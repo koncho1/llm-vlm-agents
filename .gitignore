@@ -12,4 +12,6 @@ build/
 traces/*
 !traces/.gitkeep
 data/saved_outfits.json
+data/wishlist.json
 .cache/
+sandbox/

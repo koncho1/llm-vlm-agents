@@ -49,6 +49,10 @@ class WardrobeQueryArgs(BaseModel):
         default=None,
         description="Most formal level allowed (casual < smart_casual < formal).",
     )
+    min_formality: Formality | None = Field(
+        default=None,
+        description="Least formal level allowed, e.g. 'smart_casual' for a dress code.",
+    )
     exclude_colors: list[str] = Field(default_factory=list, max_length=10)
     exclude_items: list[str] = Field(
         default_factory=list,
@@ -98,6 +102,7 @@ def search_wardrobe(**kwargs: Any) -> dict[str, Any]:
     excluded_terms = {i.lower() for i in args.exclude_items}
     required_tags = set(args.weather_tags)
     max_rank = _FORMALITY_RANK[args.max_formality] if args.max_formality else None
+    min_rank = _FORMALITY_RANK[args.min_formality] if args.min_formality else None
 
     matches = []
     for item in items:
@@ -114,6 +119,8 @@ def search_wardrobe(**kwargs: Any) -> dict[str, Any]:
         if required_tags and not required_tags.issubset(set(item["weather_tags"])):
             continue
         if max_rank is not None and _FORMALITY_RANK[item["formality"]] > max_rank:
+            continue
+        if min_rank is not None and _FORMALITY_RANK[item["formality"]] < min_rank:
             continue
         matches.append(item)
 
@@ -220,7 +227,7 @@ TOOLS = [
             "name": "search_wardrobe",
             "description": (
                 "Search the wardrobe inventory for items matching a category, "
-                "weather tags, and a maximum formality, excluding given colors "
+                "weather tags, and a formality range, excluding given colors "
                 "or items."
             ),
             "parameters": WardrobeQueryArgs.model_json_schema(),

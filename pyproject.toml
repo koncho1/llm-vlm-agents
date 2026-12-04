@@ -25,6 +25,8 @@ outfit-planner-mcp = "agent_project.mcp_server:main"
 outfit-index = "agent_project.retrieval:main"
 outfit-ask = "agent_project.ask:main"
 outfit-eval = "agent_project.evaluate:main"
+outfit-vision = "agent_project.vision_cli:main"
+outfit-vision-eval = "agent_project.vision_eval:main"
 
 [build-system]
 requires = ["hatchling"]

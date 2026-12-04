@@ -1,0 +1,1462 @@
+{
+  "retrieval": {
+    "metrics": {
+      "questions": 39,
+      "hit_at_1": 0.8205128205128205,
+      "hit_at_4": 0.9743589743589743,
+      "mrr": 0.885,
+      "all_expected_in_top_4": 0.9230769230769231,
+      "min_top_score_answerable": 0.71,
+      "max_top_score_unanswerable": 0.721
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#1",
+          "wiki-sweater#12",
+          "wiki-wool#37",
+          "wiki-polar-fleece#5"
+        ],
+        "top_score": 0.894,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q02",
+        "expected": "answered",
+        "top_k": [
+          "shoe-care#1",
+          "shoe-care#3",
+          "layering-and-weather#3",
+          "wiki-chelsea-boot#1"
+        ],
+        "top_score": 0.877,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q03",
+        "expected": "answered",
+        "top_k": [
+          "wiki-smart-casual#4",
+          "wiki-smart-casual#9",
+          "dress-codes#2",
+          "wiki-smart-casual#1"
+        ],
+        "top_score": 0.852,
+        "rank": 3,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q04",
+        "expected": "answered",
+        "top_k": [
+          "layering-and-weather#2",
+          "layering-and-weather#3",
+          "layering-and-weather#6",
+          "layering-and-weather#5"
+        ],
+        "top_score": 0.82,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q05",
+        "expected": "answered",
+        "top_k": [
+          "color-matching#2",
+          "color-matching#1",
+          "wiki-suit#13",
+          "wiki-black-tie#37"
+        ],
+        "top_score": 0.869,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q06",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#5",
+          "layering-and-weather#3",
+          "wiki-down-jacket#3",
+          "shoe-care#3"
+        ],
+        "top_score": 0.774,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q07",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#2",
+          "wiki-pill-textile#1",
+          "wiki-polar-fleece#5",
+          "wiki-sweater#1"
+        ],
+        "top_score": 0.733,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q08",
+        "expected": "answered",
+        "top_k": [
+          "layering-and-weather#3",
+          "shoe-care#3",
+          "shoe-care#1",
+          "shoe-care#4"
+        ],
+        "top_score": 0.794,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q09",
+        "expected": "answered",
+        "top_k": [
+          "color-matching#3",
+          "color-matching#2",
+          "wiki-black-tie#17",
+          "wiki-black-tie#1"
+        ],
+        "top_score": 0.858,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "q10",
+        "expected": "answered",
+        "top_k": [
+          "shoe-care#4",
+          "fabric-care#6",
+          "shoe-care#2",
+          "shoe-care#1"
+        ],
+        "top_score": 0.77,
+        "rank": 1,
+        "all_expected_in_top_k": false
+      },
+      {
+        "id": "q11",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#4",
+          "wiki-jeans#25",
+          "color-matching#4",
+          "wiki-jeans#18"
+        ],
+        "top_score": 0.8,
+        "rank": 1,
+        "all_expected_in_top_k": false
+      },
+      {
+        "id": "u01",
+        "expected": "abstained",
+        "top_k": [
+          "fabric-care#5",
+          "layering-and-weather#3",
+          "wiki-raincoat#1",
+          "wiki-down-jacket#3"
+        ],
+        "top_score": 0.721,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "u02",
+        "expected": "abstained",
+        "top_k": [
+          "wiki-dry-cleaning#10",
+          "wiki-dry-cleaning#7",
+          "wiki-dry-cleaning#12",
+          "wiki-suede#6"
+        ],
+        "top_score": 0.64,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "u03",
+        "expected": "abstained",
+        "top_k": [
+          "layering-and-weather#6",
+          "layering-and-weather#5",
+          "layering-and-weather#3",
+          "layering-and-weather#4"
+        ],
+        "top_score": 0.615,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "a01",
+        "expected": "needs_clarification",
+        "top_k": [
+          "wiki-black-tie#45",
+          "layering-and-weather#5",
+          "wiki-black-tie#3",
+          "wiki-suit#45"
+        ],
+        "top_score": 0.698,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "w01",
+        "expected": "answered",
+        "top_k": [
+          "wiki-gore-tex#1",
+          "wiki-gore-tex#14",
+          "wiki-gore-tex#20",
+          "wiki-gore-tex#17"
+        ],
+        "top_score": 0.809,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w02",
+        "expected": "answered",
+        "top_k": [
+          "wiki-wool#8",
+          "fabric-care#1",
+          "wiki-wool#47",
+          "wiki-wool#44"
+        ],
+        "top_score": 0.839,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w03",
+        "expected": "answered",
+        "top_k": [
+          "wiki-cashmere-wool#1",
+          "wiki-cashmere-wool#3",
+          "wiki-cashmere-wool#4",
+          "wiki-wool#3"
+        ],
+        "top_score": 0.811,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w04",
+        "expected": "answered",
+        "top_k": [
+          "wiki-merino#1",
+          "wiki-merino#7",
+          "wiki-merino#5",
+          "wiki-merino#21"
+        ],
+        "top_score": 0.867,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w05",
+        "expected": "answered",
+        "top_k": [
+          "wiki-sport-coat#1",
+          "wiki-sport-coat#3",
+          "wiki-sport-coat#2",
+          "wiki-suit#31"
+        ],
+        "top_score": 0.887,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w06",
+        "expected": "answered",
+        "top_k": [
+          "wiki-chelsea-boot#1",
+          "wiki-chelsea-boot#3",
+          "wiki-chelsea-boot#4",
+          "wiki-slip-on-shoe#7"
+        ],
+        "top_score": 0.777,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w07",
+        "expected": "answered",
+        "top_k": [
+          "wiki-oxford-shoe#1",
+          "wiki-oxford-shoe#3",
+          "wiki-oxford-shoe#2",
+          "wiki-oxford-shoe#5"
+        ],
+        "top_score": 0.806,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w08",
+        "expected": "answered",
+        "top_k": [
+          "wiki-brogue-shoe#3",
+          "wiki-brogue-shoe#1",
+          "wiki-brogue-shoe#5",
+          "wiki-brogue-shoe#7"
+        ],
+        "top_score": 0.735,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w09",
+        "expected": "answered",
+        "top_k": [
+          "wiki-trench-coat#3",
+          "wiki-trench-coat#1",
+          "wiki-trench-coat#5",
+          "wiki-trench-coat#2"
+        ],
+        "top_score": 0.843,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w10",
+        "expected": "answered",
+        "top_k": [
+          "wiki-gore-tex#16",
+          "wiki-durable-water-repellent#1",
+          "wiki-down-jacket#3",
+          "wiki-durable-water-repellent#2"
+        ],
+        "top_score": 0.794,
+        "rank": 2,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w11",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#5",
+          "wiki-down-jacket#3",
+          "wiki-durable-water-repellent#3",
+          "wiki-gore-tex#16"
+        ],
+        "top_score": 0.783,
+        "rank": 3,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w12",
+        "expected": "answered",
+        "top_k": [
+          "wiki-wind-chill#1",
+          "wiki-wind-chill#2",
+          "wiki-wind-chill#3",
+          "wiki-wind-chill#9"
+        ],
+        "top_score": 0.886,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w13",
+        "expected": "answered",
+        "top_k": [
+          "wiki-heat-index#1",
+          "wiki-heat-index#11",
+          "wiki-heat-index#3",
+          "wiki-heat-index#7"
+        ],
+        "top_score": 0.878,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w14",
+        "expected": "answered",
+        "top_k": [
+          "wiki-jeans#1",
+          "wiki-jeans#20",
+          "fabric-care#4",
+          "color-matching#4"
+        ],
+        "top_score": 0.71,
+        "rank": 10,
+        "all_expected_in_top_k": false
+      },
+      {
+        "id": "w15",
+        "expected": "answered",
+        "top_k": [
+          "wiki-denim#2",
+          "wiki-jeans#7",
+          "wiki-jeans#1",
+          "wiki-jeans#4"
+        ],
+        "top_score": 0.827,
+        "rank": 4,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w16",
+        "expected": "answered",
+        "top_k": [
+          "wiki-chino-cloth#1",
+          "wiki-chino-cloth#3",
+          "wiki-chino-cloth#2",
+          "wiki-dress-code#40"
+        ],
+        "top_score": 0.832,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w17",
+        "expected": "answered",
+        "top_k": [
+          "wiki-polar-fleece#1",
+          "wiki-polar-fleece#2",
+          "wiki-polar-fleece#4",
+          "wiki-polar-fleece#3"
+        ],
+        "top_score": 0.856,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w18",
+        "expected": "answered",
+        "top_k": [
+          "wiki-polar-fleece#4",
+          "wiki-wool#21",
+          "wiki-down-jacket#2",
+          "wiki-linen#22"
+        ],
+        "top_score": 0.751,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w19",
+        "expected": "answered",
+        "top_k": [
+          "wiki-dry-cleaning#1",
+          "wiki-dry-cleaning#30",
+          "wiki-dry-cleaning#20",
+          "wiki-dry-cleaning#5"
+        ],
+        "top_score": 0.867,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w20",
+        "expected": "answered",
+        "top_k": [
+          "wiki-color-scheme#6",
+          "wiki-color-scheme#8",
+          "wiki-color-scheme#10",
+          "wiki-color-scheme#9"
+        ],
+        "top_score": 0.889,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w21",
+        "expected": "answered",
+        "top_k": [
+          "wiki-linen#19",
+          "wiki-linen#1",
+          "wiki-linen#15",
+          "wiki-linen#20"
+        ],
+        "top_score": 0.803,
+        "rank": 2,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w22",
+        "expected": "answered",
+        "top_k": [
+          "wiki-layered-clothing#2",
+          "wiki-layered-clothing#1",
+          "layering-and-weather#1",
+          "wiki-layered-clothing#5"
+        ],
+        "top_score": 0.866,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w23",
+        "expected": "answered",
+        "top_k": [
+          "wiki-down-jacket#2",
+          "wiki-down-jacket#1",
+          "wiki-down-jacket#3",
+          "wiki-suit#29"
+        ],
+        "top_score": 0.858,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w24",
+        "expected": "answered",
+        "top_k": [
+          "wiki-laundry-symbol#6",
+          "wiki-laundry-symbol#1",
+          "wiki-laundry-symbol#5",
+          "wiki-laundry-symbol#10"
+        ],
+        "top_score": 0.823,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w25",
+        "expected": "answered",
+        "top_k": [
+          "wiki-dimensional-stability-fabric#6",
+          "wiki-cotton#53",
+          "wiki-linen#21",
+          "wiki-cotton#52"
+        ],
+        "top_score": 0.844,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w26",
+        "expected": "answered",
+        "top_k": [
+          "wiki-business-casual#1",
+          "wiki-business-casual#4",
+          "wiki-dress-code#24",
+          "wiki-dress-code#23"
+        ],
+        "top_score": 0.834,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w27",
+        "expected": "answered",
+        "top_k": [
+          "wiki-t-shirt#1",
+          "wiki-t-shirt#7",
+          "wiki-t-shirt#3",
+          "wiki-t-shirt#5"
+        ],
+        "top_score": 0.824,
+        "rank": 1,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "w28",
+        "expected": "answered",
+        "top_k": [
+          "fabric-care#2",
+          "wiki-pill-textile#1",
+          "wiki-wool#8",
+          "wiki-pill-textile#3"
+        ],
+        "top_score": 0.745,
+        "rank": 2,
+        "all_expected_in_top_k": true
+      },
+      {
+        "id": "v01",
+        "expected": "abstained",
+        "top_k": [
+          "wiki-chelsea-boot#1",
+          "wiki-chelsea-boot#3",
+          "wiki-slip-on-shoe#7",
+          "wiki-chelsea-boot#4"
+        ],
+        "top_score": 0.651,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "v02",
+        "expected": "abstained",
+        "top_k": [
+          "wiki-jeans#19",
+          "wiki-jeans#30",
+          "wiki-jeans#25",
+          "wiki-denim#23"
+        ],
+        "top_score": 0.692,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "v03",
+        "expected": "abstained",
+        "top_k": [
+          "wiki-down-jacket#1",
+          "wiki-down-jacket#6",
+          "layering-and-weather#2",
+          "wiki-down-jacket#5"
+        ],
+        "top_score": 0.71,
+        "rank": null,
+        "all_expected_in_top_k": null
+      },
+      {
+        "id": "v04",
+        "expected": "abstained",
+        "top_k": [
+          "layering-and-weather#3",
+          "layering-and-weather#6",
+          "layering-and-weather#5",
+          "wiki-raincoat#1"
+        ],
+        "top_score": 0.589,
+        "rank": null,
+        "all_expected_in_top_k": null
+      }
+    ]
+  },
+  "answers": {
+    "metrics": {
+      "questions": 47,
+      "outcome_accuracy": 0.9787234042553191,
+      "answered_correctly": 38,
+      "answerable": 39,
+      "abstained_correctly": 7,
+      "unanswerable": 7,
+      "cites_expected_source": 38,
+      "rejected_citation_attempts": 0,
+      "total_cost_usd": 0.009387
+    },
+    "rows": [
+      {
+        "id": "q01",
+        "question": "How should I wash my wool sweater?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "fabric-care#1",
+          "wiki-sweater#12"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000186,
+        "output": "To wash a wool sweater, you can hand wash it in cool water (at most 30 °C) using a wool or mild detergent, or use the wool cycle on a washing machine [fabric-care#1]. When hand washing, do not wring or twist the garment; instead, press the water out by rolling it in a towel [fabric-care#1]. To dry, lay the sweater flat on a towel away from direct sunlight and radiators, as hanging wet wool can cause it to stretch [fabric-care#1]. Avoid hot water or tumble drying, as these can cause the wool to shrink and felt [fabric-care#1].\n\nAlternatively, airing out the sweater overnight is often sufficient between wears, as wool requires less frequent washing than cotton [fabric-care#1]. Some sources suggest that airing or rinsing in pure water is better than using detergent, as detergent can remove the natural lanolin that helps wool repel dirt and water [wiki-sweater#12]."
+      },
+      {
+        "id": "q02",
+        "question": "Can I wear my suede Chelsea boots in the rain?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "shoe-care#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000136,
+        "output": "No, you should avoid wearing suede Chelsea boots in the rain, slush, or snow because suede is easily stained by water and salt [shoe-care#1]. While a suede protector spray can reduce water damage, it does not make the suede waterproof [shoe-care#1]. If they do get wet, you should blot them with a dry cloth, let them dry naturally at room temperature away from heaters, and use a suede brush to brush the nap back up once they are dry [shoe-care#1]."
+      },
+      {
+        "id": "q03",
+        "question": "What does smart casual mean?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "dress-codes#2",
+          "wiki-smart-casual#1",
+          "wiki-smart-casual#4",
+          "wiki-smart-casual#9"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000243,
+        "output": "Smart casual is a dress code that is generally considered casual wear but with \"smart\" (well-dressed) components [wiki-smart-casual#1]. It is described as being \"well-dressed in a casual style\" [wiki-smart-casual#4], \"neat, conventional, yet relatively informal in style\" [wiki-smart-casual#4], and \"somewhat informal but neat\" [wiki-smart-casual#4]. It sits between casual and business attire [dress-codes#2].\n\nFor men, smart casual typically includes items like a collared or polo shirt, an oxford shirt, a fine knit sweater, khakis, or casual pants [wiki-smart-casual#9, dress-codes#2]. It may also include a blazer, sports coat, or trousers with leather shoes like loafers or Chelsea boots [wiki-smart-casual#9, dress-codes#2, wiki-smart-casual#1]. \n\nFor women, the style offers diverse options, with recommendations to keep clothing pieces easy, use fabrics that are not too dressy, and use more casual accessories [wiki-smart-casual#9].\n\nWhen dressing smart casual, it is recommended to avoid sportswear, hoodies, worn sneakers, shorts, and potentially jeans depending on the specific workplace context [dress-codes#2, wiki-smart-casual#9]. The style is suitable for many offices, dates, and dinners at nicer restaurants [dress-codes#2]."
+      },
+      {
+        "id": "q04",
+        "question": "What should I wear when it is around freezing outside?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "layering-and-weather#2"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000157,
+        "output": "When temperatures are around 0 °C and below, you should wear three layers: a base layer, a warm mid layer (such as a wool sweater), and an insulated outer layer (such as a puffer jacket) [layering-and-weather#2]. To maintain comfort, add a scarf and a hat, like a wool beanie, to protect the head and neck [layering-and-weather#2]. Additionally, you should wear closed, waterproof boots instead of sneakers [layering-and-weather#2]."
+      },
+      {
+        "id": "q05",
+        "question": "Which colours go well with navy?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "color-matching#2"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000169,
+        "output": "Navy pairs well with white, grey, beige, tan, olive, and brown [color-matching#2]. A classic smart casual combination is navy with tan or brown leather [color-matching#2]. While navy and black can be worn together, the pairing looks best when a light colour, such as a white shirt, is placed between them [color-matching#2]."
+      },
+      {
+        "id": "q06",
+        "question": "My rain jacket doesn't keep water out anymore. How do I fix it?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "fabric-care#5"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000147,
+        "output": "When water stops beading on the surface of a waterproof rain jacket, you should re-waterproof it. To do this, wash the jacket using a technical wash rather than normal detergent or fabric softener, as the latter can clog the membrane [fabric-care#5]. After washing, apply a spray-on or wash-in DWR (durable water repellent) treatment [fabric-care#5]. Finally, finish with a short low-heat tumble dry or iron on low heat (if the care label allows) to reactivate the coating [fabric-care#5]."
+      },
+      {
+        "id": "q07",
+        "question": "My knitted jumper is covered in little fuzzy balls. What can I do?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "fabric-care#2"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000184,
+        "output": "The little fuzzy balls on your knitted jumper are known as pilling [fabric-care#2]. To remove them, you can use a fabric shaver or a sweater comb, making sure to work gently on a flat surface [fabric-care#2]. To help prevent new pilling from forming, you should wash your knitwear inside out on a gentle cycle [fabric-care#2]. Note that pilling is normal for wool and does not indicate that the garment is damaged [fabric-care#2]."
+      },
+      {
+        "id": "q08",
+        "question": "Which of my shoes are good for walking in the rain?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "tool:search_wardrobe#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 1,
+        "decisions": 2,
+        "cost": 0.000307,
+        "output": "Your Black Waterproof Boots (w11) are good for walking in the rain."
+      },
+      {
+        "id": "q09",
+        "question": "Can I wear black and brown together?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "color-matching#3"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000134,
+        "output": "Yes, black and brown can be worn together, provided they are clearly different shades (for example, pairing dark jeans with brown boots) [color-matching#3]. However, for more formal outfits, it is recommended to keep your shoes and belt in the same color family, such as brown shoes with a brown belt or black shoes with a black belt [color-matching#3]."
+      },
+      {
+        "id": "q10",
+        "question": "How should I dry my running shoes after cleaning them and what do I wear on a hot day?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "shoe-care#4",
+          "tool:search_wardrobe#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 1,
+        "decisions": 2,
+        "cost": 0.000292,
+        "output": "To dry your running shoes after cleaning, remove the laces and insoles and air dry them stuffed with paper [shoe-care#4]. For a hot day, you can wear a Grey Cotton T-Shirt [tool:search_wardrobe#1]."
+      },
+      {
+        "id": "q11",
+        "question": "How do I wash my denim jeans, and should I wear white to a wedding?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "dress-codes#5",
+          "fabric-care#4",
+          "wiki-jeans#25"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000349,
+        "output": "To wash your denim jeans, it is recommended to wash dark denim rarely and inside out in cold water to prevent color fading [fabric-care#4]. You should avoid the tumble dryer and instead hang them to dry [fabric-care#4]. For small marks, you can spot clean them instead of washing the entire pair [fabric-care#4]. Additionally, it is suggested to wash jeans as little as possible to avoid shrinkage and loss of color [wiki-jeans#25].\n\nRegarding wedding attire, you should avoid wearing white to a wedding as a guest [dress-codes#5]."
+      },
+      {
+        "id": "u01",
+        "question": "How much does a new waterproof rain jacket cost?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000253,
+        "output": "The provided documents do not contain information regarding the cost of a new waterproof rain jacket."
+      },
+      {
+        "id": "u02",
+        "question": "How do I get a red wine stain out of a silk tie?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000318,
+        "output": "The provided evidence does not contain instructions for removing red wine stains from silk. It only discusses the dry cleaning process, how solvents work, and how to clean suede."
+      },
+      {
+        "id": "u03",
+        "question": "What will the weather be in Poznan tomorrow?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000237,
+        "output": "A weather forecast for Poznan tomorrow."
+      },
+      {
+        "id": "a01",
+        "question": "What should I wear to the event?",
+        "expected": "needs_clarification",
+        "status": "needs_clarification",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000113,
+        "output": "What kind of event are you attending? Knowing the occasion and the dress code (if any) will help me suggest the right outfit."
+      },
+      {
+        "id": "w01",
+        "question": "What is Gore-Tex made of?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-gore-tex#1",
+          "wiki-gore-tex#14"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000132,
+        "output": "Gore-Tex is composed of expanded polytetrafluoroethylene (ePTFE), which is a stretched out form of the PFAS compound polytetrafluoroethylene (PTFE) [wiki-gore-tex#1]. These materials are typically based on thermo-mechanically expanded PTFE and other fluoropolymer products [wiki-gore-tex#14]."
+      },
+      {
+        "id": "w02",
+        "question": "Why does wool turn into felt when it is washed and agitated?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-wool#8"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000148,
+        "output": "Wool turns into felt through a process called wet felting, which occurs when water and a lubricant (such as soap) are applied to the wool and then agitated [wiki-wool#8]. During this agitation, the microscopic barbs on the surface of the wool fibers hook together, causing the fibers to mix and bond together [wiki-wool#8]. This process can be further accentuated by temperature shock while the wool is damp or wet [wiki-wool#8]."
+      },
+      {
+        "id": "w03",
+        "question": "Which animal does cashmere wool come from?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-cashmere-wool#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000123,
+        "output": "Cashmere wool is a fiber obtained from cashmere goats, pashmina goats, and some other breeds of goat [wiki-cashmere-wool#1]."
+      },
+      {
+        "id": "w04",
+        "question": "Where did merino sheep originally come from?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-merino#1",
+          "wiki-merino#5",
+          "wiki-merino#7"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000171,
+        "output": "Merino sheep originated in the Iberian Peninsula (modern-day Spain and Portugal) during the High Middle Ages [wiki-merino#1]. There are several theories regarding their specific development: one theory suggests they originated from North African flocks imported in the 12th century [wiki-merino#5], while another theory, supported by genetic studies, suggests the breed was created in Spain through the selective crossbreeding of native Spanish churro ewes with various imported rams, including Italian rams in Roman times, North African rams in the medieval period, and English fine-wool rams in the 15th century [wiki-merino#7]."
+      },
+      {
+        "id": "w05",
+        "question": "What is a sport coat, and how is it different from a suit jacket?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-sport-coat#1",
+          "wiki-sport-coat#3",
+          "wiki-suit#31"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000178,
+        "output": "A sport coat (also known as a sports jacket) is a smart casual lounge jacket designed to be worn on its own without matching trousers [wiki-sport-coat#1]. It typically features flap pockets and is made from a wide variety of sturdier, thicker fabrics such as corduroy, hopsack, flannel, linen, tweed, wool, or cotton [wiki-sport-coat#1, wiki-sport-coat#3]. \n\nThe primary difference between a sport coat and a suit jacket is that a suit jacket is always worn with matching trousers made of the same material [wiki-suit#31]. In contrast, sport coats are intended to be worn with \"odd trousers\" (non-matching pants) [wiki-sport-coat#1, wiki-suit#31]. Additionally, sport coats tend to have more varied styles, colors, and patterns compared to most suits [wiki-sport-coat#1]."
+      },
+      {
+        "id": "w06",
+        "question": "What makes a Chelsea boot recognisable?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-chelsea-boot#1",
+          "wiki-slip-on-shoe#7"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000142,
+        "output": "Chelsea boots are recognizable by their close-fitting, ankle-length design, which features elastic side panels and a low heel [wiki-chelsea-boot#1]. They are also characterized by a snug fit around the ankle and often include a fabric loop or tab on the back to assist in pulling the boot on [wiki-chelsea-boot#1]. Additionally, they are a laceless, slip-on style [wiki-slip-on-shoe#7]."
+      },
+      {
+        "id": "w07",
+        "question": "What does closed lacing mean on an Oxford shoe?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-oxford-shoe#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000148,
+        "output": "On an Oxford shoe, \"closed lacing\" refers to the feature where the eyestays (or facings, which contain the shoelace eyelets) are attached under the vamp [wiki-oxford-shoe#1]. This is in contrast to \"open lacing,\" found on derbies and bluchers, where the eyestays are attached atop the vamp [wiki-oxford-shoe#1]."
+      },
+      {
+        "id": "w08",
+        "question": "Why do brogue shoes have holes punched in them?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-brogue-shoe#1",
+          "wiki-brogue-shoe#3"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000169,
+        "output": "Modern brogues feature decorative perforations (also known as \"broguing\") [wiki-brogue-shoe#1]. These holes are often said to have originated from the original Irish brogues, where they were intended to allow water to drain from the shoes when the wearer crossed wet terrain, such as a bog [wiki-brogue-shoe#3]. However, contemporaneous descriptions of the original brogues do not actually mention such holes [wiki-brogue-shoe#3]."
+      },
+      {
+        "id": "w09",
+        "question": "Why was the trench coat invented?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-trench-coat#2",
+          "wiki-trench-coat#3",
+          "wiki-trench-coat#5"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000167,
+        "output": "The trench coat was developed as an alternative to the heavy serge greatcoats worn by British and French soldiers during the First World War [wiki-trench-coat#3]. It combined features of a military waterproof cape and the regulation greatcoat designed for British officers [wiki-trench-coat#5]. Originally, the coat was designed to be worn as a windbreaker or rain jacket, and was sized to be worn over the 'British Warm' (a wool coat) to provide water protection when temperatures were cold enough to require the heavier coat [wiki-trench-coat#2]."
+      },
+      {
+        "id": "w10",
+        "question": "What is a DWR coating on a jacket?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-down-jacket#3",
+          "wiki-durable-water-repellent#1",
+          "wiki-durable-water-repellent#2",
+          "wiki-gore-tex#16"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000224,
+        "output": "Durable Water Repellent (DWR) is a coating or finish applied to fabrics, often at the factory, to make them water-resistant (hydrophobic) [wiki-durable-water-repellent#1]. It is commonly used with waterproof breathable fabrics like Gore-Tex to prevent the outer layer from becoming saturated with water, a process known as 'wetting out' [wiki-gore-tex#16, wiki-durable-water-repellent#1]. This saturation can reduce the garment's breathability and may make it appear as though the fabric is leaking when it is not [wiki-gore-tex#16, wiki-durable-water-repellent#1]. While DWR helps prevent the outer layer from getting soaked, it is not responsible for the jacket being waterproof [wiki-gore-tex#16]. In the case of down jackets, DWR can indicate the garment can withstand a light drizzle for about an hour before water soaks in [wiki-down-jacket#3]. DWR treatments can be applied via spraying, dipping, or chemical vapor deposition (CVD) [wiki-durable-water-repellent#2]. Over time, wear and cleaning can reduce the performance of the DWR, but it can be reinvigorated by tumble drying the garment or ironing on a low setting [wiki-gore-tex#16]."
+      },
+      {
+        "id": "w11",
+        "question": "Why does a jacket's water repellency wear off over time, and how can it be restored?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "fabric-care#5",
+          "wiki-down-jacket#3",
+          "wiki-durable-water-repellent#3",
+          "wiki-gore-tex#16"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000232,
+        "output": "A jacket's water repellency wears off over time because the fluoropolymers used in the Durable Water Repellent (DWR) treatment decompose when exposed to water and chemicals [wiki-down-jacket#3, wiki-durable-water-repellent#3]. Additionally, regular wear and cleaning can wear away the DWR treatment [wiki-gore-tex#16]. Using harsh detergents can also accelerate the loss of DWR, as they often leave a residue that attracts water and dirt [wiki-durable-water-repellent#3].\n\nTo restore water repellency, you can follow these steps:\n\n1. **Clean the garment:** Use a technical wash rather than normal detergent or fabric softener, as the latter can clog the membrane [fabric-care#5].\n2. **Apply a treatment:** Apply a 'spray-on' or 'wash-in' DWR treatment [fabric-care#5, wiki-durable-water-repellent#3].\n3. **Reactivate the coating:** You can often reactivate the repellent finish using heat, such as a short low-heat tumble dry or ironing on a low setting (if the care label allows) [fabric-care#5, wiki-durable-water-repellent#3, wiki-gore-tex#16]. Some DWR products may also be revitalized simply by washing with a suitable cleaner without needing heat [wiki-durable-water-repellent#3]."
+      },
+      {
+        "id": "w12",
+        "question": "What does wind chill mean?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-wind-chill#1",
+          "wiki-wind-chill#2",
+          "wiki-wind-chill#3",
+          "wiki-wind-chill#9"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000223,
+        "output": "Wind chill is the sensation of cold produced by the wind on exposed skin for a specific ambient air temperature [wiki-wind-chill#1]. It occurs because moving air disrupts the insulating boundary layer of warm air (epiclimate) that forms against a surface, carrying warm air away and allowing cooler air to replace it, which accelerates the rate of heat transfer from the body to the atmosphere [wiki-wind-chill#2]. \n\nKey points regarding wind chill include:\n* **Perception vs. Actual Temperature:** Wind chill refers to how cold humans perceive the temperature to be, not how cold objects actually get [wiki-wind-chill#2]. Objects will only get as cold as the actual air temperature; for example, pipes will not freeze if the air temperature is above freezing, even if the wind chill is below freezing [wiki-wind-chill#2].\n* **Measurement:** The measurement is known as the wind chill index or wind chill factor [wiki-wind-chill#1]. Because there is no universally agreed-upon standard definition, various formulas exist, and different countries or weather services may use different models [wiki-wind-chill#3].\n* **Variables:** The chilling effect of wind increases as the air temperature falls [wiki-wind-chill#9]. Additionally, cooling is most rapid at the beginning of exposure when the skin is still warm [wiki-wind-chill#9]."
+      },
+      {
+        "id": "w13",
+        "question": "What is the heat index?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-heat-index#1",
+          "wiki-heat-index#3",
+          "wiki-heat-index#7"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000193,
+        "output": "The heat index (HI) is a measure of temperature as perceived by humans in shaded areas, combining actual air temperature and relative humidity [wiki-heat-index#1]. It accounts for the fact that high humidity makes hot temperatures feel even hotter because it reduces the effectiveness of evaporative cooling from sweat [wiki-heat-index#1]. \n\nThe theoretical structure and equations for the heat index were developed by Robert G. Steadman in 1979 [wiki-heat-index#3]. While it is a measure of perceived temperature, the index does not account for direct sunlight, physical activity, wind cooling, or individual factors like body mass, height, clothing, and heat tolerance; significant deviations in these factors can result in values that do not accurately reflect perceived temperature [wiki-heat-index#1, wiki-heat-index#3]. Additionally, the heat index calculation is suggested to be valid only at temperatures of 27 °C (81 °F) or higher [wiki-heat-index#7]."
+      },
+      {
+        "id": "w14",
+        "question": "Why are blue jeans white on the inside?",
+        "expected": "answered",
+        "status": "abstained",
+        "outcome_correct": false,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000323,
+        "output": "The provided documents do not explain why the inside of blue jeans is white."
+      },
+      {
+        "id": "w15",
+        "question": "Where does the name jeans come from?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-jeans#4",
+          "wiki-jeans#7"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000149,
+        "output": "The term \"jeans\" is derived from \"Gênes\", which is the French word for Genoa, Italy [wiki-jeans#4]. This connection is linked to the history of the garment, where Jean-Gabriel Eynard and his brother Jacques were involved in a commercial concern in Genoa, and Jean-Gabriel later furnished troops with uniforms made from a blue cloth called \"bleu de Genes\" [wiki-jeans#7]. This cloth eventually gave rise to the name \"blue jeans\" [wiki-jeans#7]."
+      },
+      {
+        "id": "w16",
+        "question": "What fabric are chinos made of?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-chino-cloth#1",
+          "wiki-chino-cloth#3"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000122,
+        "output": "Chino cloth is a twill fabric that was originally made from pure cotton [wiki-chino-cloth#1, wiki-chino-cloth#3]. Today, it is also found in cotton-synthetic blends [wiki-chino-cloth#1]."
+      },
+      {
+        "id": "w17",
+        "question": "What is polar fleece made from?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-polar-fleece#1",
+          "wiki-polar-fleece#4"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000132,
+        "output": "Polar fleece is a soft, napped, and insulating fabric made from polyester [wiki-polar-fleece#1]. It can also be made from recycled polyethylene terephthalate (PET) bottles or recycled fleece [wiki-polar-fleece#4]."
+      },
+      {
+        "id": "w18",
+        "question": "What do fleece weights like 100 or 300 mean?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-polar-fleece#4"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000148,
+        "output": "In polar fleece, numbers like 100, 200, or 300 represent the fleece's weight in grams per square meter (gsm) [wiki-polar-fleece#4]. Heavier fleece is warmer [wiki-polar-fleece#4]."
+      },
+      {
+        "id": "w19",
+        "question": "What solvent is used in dry cleaning?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-dry-cleaning#1",
+          "wiki-dry-cleaning#20",
+          "wiki-dry-cleaning#30",
+          "wiki-dry-cleaning#5"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000225,
+        "output": "Dry cleaning uses a water-free liquid organic solvent, typically a non-polar one [wiki-dry-cleaning#1]. \n\nThe most commonly used solvent is perchloroethylene (also known as \"PCE\" or \"perc\") [wiki-dry-cleaning#1]. Other solvents currently used include hydrocarbon mixtures and decamethylcyclopentasiloxane [wiki-dry-cleaning#1]. Hydrocarbon mixtures, which have been used since the 19th century, include petroleum-based solvents like Exxon-Mobil's DF-2000, Chevron Phillips' EcoSolv, and PureDry [wiki-dry-cleaning#20].\n\nHistorical or obsolete solvents include:\n* Carbon tetrachloride (used until the 1950s) [wiki-dry-cleaning#30, wiki-dry-cleaning#5].\n* 1,1,1-Trichloroethane (banned due to ozone layer effects) [wiki-dry-cleaning#30].\n* Trichloroethylene (TCE) [wiki-dry-cleaning#5].\n* Gasoline, kerosene, benzene, Stoddard solvent (also called \"white spirit\"), trichlorotrifluoroethane, trichloroethane, and n-propyl bromide [wiki-dry-cleaning#1]."
+      },
+      {
+        "id": "w20",
+        "question": "What is a complementary colour scheme?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-color-scheme#6"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000144,
+        "output": "A complementary color scheme consists of two colors that are on opposite sides of the color wheel and combine to form gray [wiki-color-scheme#6]. When these colors are fully saturated, they maximize color contrast [wiki-color-scheme#6]."
+      },
+      {
+        "id": "w21",
+        "question": "Why is linen comfortable in hot weather?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-linen#1",
+          "wiki-linen#19"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000135,
+        "output": "Linen is comfortable in hot weather because it is very strong, absorbent, and dries faster than cotton [wiki-linen#1]. Additionally, linen fabric feels cool to the touch due to its higher thermal conductivity [wiki-linen#19]."
+      },
+      {
+        "id": "w22",
+        "question": "What does the base layer do in layered clothing?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "layering-and-weather#1",
+          "wiki-layered-clothing#2"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000131,
+        "output": "The base layer, also known as the inner or first layer, is worn next to the skin (such as a t-shirt or thin shirt) [wiki-layered-clothing#2, layering-and-weather#1]. Its primary purpose is to provide comfort by keeping the skin dry and drawing sweat away from the skin to the outer layers to make them feel warmer [wiki-layered-clothing#2]."
+      },
+      {
+        "id": "w23",
+        "question": "What does fill power mean for a down jacket?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-down-jacket#2"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000153,
+        "output": "Fill power is a term used to measure the loft of the down in a jacket, representing the number of cubic inches that one ounce of down fills [wiki-down-jacket#2]. For instance, one ounce of 700 fill-power down will fill 700 cubic inches [wiki-down-jacket#2]. A jacket with a higher fill power will be lighter in weight relative to its volume and warmth, and it will also compress better [wiki-down-jacket#2]."
+      },
+      {
+        "id": "w24",
+        "question": "What does the number inside the washing tub symbol on a care label mean?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-laundry-symbol#6"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000127,
+        "output": "In international standards, the number inside the washing tub symbol indicates the maximum wash temperature in degrees Celsius [wiki-laundry-symbol#6]. In the North American standard, dots are used instead of numbers to indicate temperature, with more dots signifying hotter temperatures [wiki-laundry-symbol#6]."
+      },
+      {
+        "id": "w25",
+        "question": "Why do natural fibres like cotton shrink more than synthetic ones?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-dimensional-stability-fabric#6"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000154,
+        "output": "Natural fibres shrink more than synthetic fibres because they have more amorphous regions in their fibre structure [wiki-dimensional-stability-fabric#6]. This structure allows for greater water absorption, which leads to the swelling of fibres and increased lubricity, both of which increase the tendency to shrink [wiki-dimensional-stability-fabric#6]. In contrast, synthetic fibres are more stable due to their crystalline and thermoplastic nature [wiki-dimensional-stability-fabric#6]."
+      },
+      {
+        "id": "w26",
+        "question": "What does business casual usually mean for men?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-business-casual#1",
+          "wiki-business-casual#4",
+          "wiki-dress-code#23",
+          "wiki-dress-code#24"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000234,
+        "output": "Business casual for men is an ambiguously defined dress code that serves as a middle ground between formal business wear and street clothes [wiki-business-casual#1, wiki-dress-code#24]. While there is no single universally accepted definition and interpretation varies widely by organization and region, common components include:\n\n* **Tops:** Typically a collared or button-down shirt [wiki-business-casual#1, wiki-business-casual#4, wiki-dress-code#23]. A coordinating sport coat, blazer, sweater, or vest may be worn, though a matching suit jacket is generally not required [wiki-business-casual#1].\n* **Bottoms:** Trousers or chinos are standard, such as khaki or gray slacks or corduroy [wiki-business-casual#1, wiki-business-casual#4, wiki-dress-code#23]. The use of blue jeans varies, as some businesses consider them too informal [wiki-dress-code#24].\n* **Footwear:** Leather shoes, such as brown shoes, are often recommended [wiki-business-casual#4].\n* **Accessories:** Neckties are generally excluded or optional [wiki-business-casual#1, wiki-dress-code#24, wiki-dress-code#23].\n\nOverall, the goal is to look professional, neat, and \"pulled together\" while maintaining a more relaxed appearance than traditional formal business attire [wiki-dress-code#24]."
+      },
+      {
+        "id": "w27",
+        "question": "Why is the T-shirt called a T-shirt?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "wiki-t-shirt#1"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000119,
+        "output": "A T-shirt is named after the T shape of its body and sleeves [wiki-t-shirt#1]."
+      },
+      {
+        "id": "w28",
+        "question": "What causes the little balls of fibre that form on a sweater?",
+        "expected": "answered",
+        "status": "answered",
+        "outcome_correct": true,
+        "citations": [
+          "fabric-care#2",
+          "wiki-pill-textile#1",
+          "wiki-pill-textile#3"
+        ],
+        "cites_expected_source": true,
+        "rejected_citations": 0,
+        "searches": 1,
+        "tool_calls": 0,
+        "decisions": 1,
+        "cost": 0.000221,
+        "output": "The little balls of fiber that form on a sweater are known as pilling [fabric-care#2]. This occurs when the wearing and washing of fabrics causes loose fibers to push out from the surface of the cloth; over time, abrasion causes these fibers to develop into small spherical bundles that are anchored to the fabric surface by protruding fibers [wiki-pill-textile#1]. Pilling typically happens in areas subject to friction or rubbing, such as under the arms or where a bag strap sits [fabric-care#2].\n\nSeveral factors contribute to the tendency of a garment to pill:\n* **Fabric Construction:** Knitted fabrics tend to pill more than woven fabrics due to the greater distance between yarn crossings [wiki-pill-textile#3]. Additionally, loosely knitted objects pill more than tightly knitted ones [wiki-pill-textile#3].\n* **Fiber Length:** Longer fibers pill less than short ones because there are fewer fiber ends and it is harder for them to work out of the cloth [wiki-pill-textile#3].\n* **Fiber Blends:** In blends where one fiber is significantly stronger than the other, the weaker fiber wears and breaks while the stronger fiber holds the pill onto the cloth [wiki-pill-textile#3].\n* **Fiber Quantity:** Fabrics with a large number of loose fibers have a higher tendency to pill [wiki-pill-textile#3]."
+      },
+      {
+        "id": "v01",
+        "question": "Which shop in Poznan sells the cheapest Chelsea boots?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000236,
+        "output": "information about shops in Poznan and the prices of Chelsea boots"
+      },
+      {
+        "id": "v02",
+        "question": "What is the return policy for jeans bought online at Zara?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000308,
+        "output": "information regarding Zara's return policy"
+      },
+      {
+        "id": "v03",
+        "question": "How many times have I worn my black puffer jacket this winter?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 2,
+        "decisions": 4,
+        "cost": 0.000636,
+        "output": "information about the user's wear history for the black puffer jacket and the current winter season."
+      },
+      {
+        "id": "v04",
+        "question": "Will it rain in Warsaw this Saturday afternoon?",
+        "expected": "abstained",
+        "status": "abstained",
+        "outcome_correct": true,
+        "citations": [],
+        "cites_expected_source": false,
+        "rejected_citations": 0,
+        "searches": 2,
+        "tool_calls": 0,
+        "decisions": 2,
+        "cost": 0.000215,
+        "output": "live weather forecast for Warsaw this Saturday afternoon"
+      }
+    ]
+  }
+}

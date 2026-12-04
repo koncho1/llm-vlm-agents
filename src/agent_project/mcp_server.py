@@ -1,9 +1,3 @@
-"""Local stdio MCP server exposing the agent's tools through the same gate.
-
-delete_saved_outfit is deliberately not exposed: this server cannot verify that
-a real user approved a call, so a remote client could never pass the gate.
-"""
-
 from typing import Any
 
 from mcp.server.fastmcp import FastMCP
@@ -25,6 +19,7 @@ def search_wardrobe(
     category: Category | None = None,
     weather_tags: list[str] | None = None,
     max_formality: Formality | None = None,
+    min_formality: Formality | None = None,
     exclude_colors: list[str] | None = None,
     exclude_items: list[str] | None = None,
 ) -> dict[str, Any]:
@@ -35,6 +30,7 @@ def search_wardrobe(
             "category": category,
             "weather_tags": weather_tags or [],
             "max_formality": max_formality,
+            "min_formality": min_formality,
             "exclude_colors": exclude_colors or [],
             "exclude_items": exclude_items or [],
         },

@@ -44,6 +44,13 @@ def test_search_wardrobe_respects_max_formality() -> None:
     assert all(item["formality"] == "casual" for item in result["items"])
 
 
+def test_search_wardrobe_respects_min_formality() -> None:
+    # Regression for vision eval N1: max_formality alone let a hoodie through
+    # for a smart-casual dress code.
+    result = search_wardrobe(category="top", min_formality="smart_casual")
+    assert [item["name"] for item in result["items"]] == ["White Oxford Shirt"]
+
+
 def test_search_wardrobe_rejects_unknown_category() -> None:
     with pytest.raises(ValidationError):
         search_wardrobe(category="hat")

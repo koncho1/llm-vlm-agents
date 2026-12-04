@@ -1,0 +1,1653 @@
+[
+ {
+  "id": "P-10463",
+  "image": "products/p10463.jpg",
+  "label": {
+   "productDisplayName": "Flying Machine Men Grey Polo Tshirts",
+   "articleType": "Tshirts",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w01 Grey Cotton T-Shirt"
+ },
+ {
+  "id": "P-34232",
+  "image": "products/p34232.jpg",
+  "label": {
+   "productDisplayName": "Proline Men Grey T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w01 Grey Cotton T-Shirt"
+ },
+ {
+  "id": "P-57933",
+  "image": "products/p57933.jpg",
+  "label": {
+   "productDisplayName": "French Connection Men Grey Melange T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Grey Melange",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w01 Grey Cotton T-Shirt"
+ },
+ {
+  "id": "P-57154",
+  "image": "products/p57154.jpg",
+  "label": {
+   "productDisplayName": "Elle Women Grey Melange T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Grey Melange",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w01 Grey Cotton T-Shirt"
+ },
+ {
+  "id": "P-5862",
+  "image": "products/p5862.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men's Stripe Black T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-10861",
+  "image": "products/p10861.jpg",
+  "label": {
+   "productDisplayName": "Wrangler Men Dirt Riders White T-Shirts",
+   "articleType": "Tshirts",
+   "baseColour": "White",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-29147",
+  "image": "products/p29147.jpg",
+  "label": {
+   "productDisplayName": "United Colors of Benetton Men Printed Green T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Green",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "green",
+  "accepted_colors": [
+   "green",
+   "olive"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-58729",
+  "image": "products/p58729.jpg",
+  "label": {
+   "productDisplayName": "Puma Women Blue T-shirt",
+   "articleType": "Tshirts",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "t-shirt",
+  "accepted_types": [
+   "t-shirt"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-24527",
+  "image": "products/p24527.jpg",
+  "label": {
+   "productDisplayName": "Mother Earth Men Olive Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Olive",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "olive",
+  "accepted_colors": [
+   "olive",
+   "green",
+   "khaki"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w04 Olive Flannel Shirt"
+ },
+ {
+  "id": "P-11145",
+  "image": "products/p11145.jpg",
+  "label": {
+   "productDisplayName": "Indigo Nation Men Bling Purple Shirts",
+   "articleType": "Shirts",
+   "baseColour": "Purple",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-18327",
+  "image": "products/p18327.jpg",
+  "label": {
+   "productDisplayName": "Wills Lifestyle Men Check Black Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-37768",
+  "image": "products/p37768.jpg",
+  "label": {
+   "productDisplayName": "John Players Men Gingham Green Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Green",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "green",
+  "accepted_colors": [
+   "green",
+   "olive"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-23956",
+  "image": "products/p23956.jpg",
+  "label": {
+   "productDisplayName": "Provogue Men Grey Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-22350",
+  "image": "products/p22350.jpg",
+  "label": {
+   "productDisplayName": "John Players Men Check Blue Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-21117",
+  "image": "products/p21117.jpg",
+  "label": {
+   "productDisplayName": "s.Oliver Men Solid White Shirt",
+   "articleType": "Shirts",
+   "baseColour": "White",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "casual shirt",
+  "accepted_types": [
+   "casual shirt",
+   "dress shirt"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-11110",
+  "image": "products/p11110.jpg",
+  "label": {
+   "productDisplayName": "Indigo Nation Men Check White Shirts",
+   "articleType": "Shirts",
+   "baseColour": "White",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w03 White Oxford Shirt"
+ },
+ {
+  "id": "P-31645",
+  "image": "products/p31645.jpg",
+  "label": {
+   "productDisplayName": "Indigo Nation Men Purple Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Purple",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-27154",
+  "image": "products/p27154.jpg",
+  "label": {
+   "productDisplayName": "Mark Taylor Men Striped Grey Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Grey",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-17536",
+  "image": "products/p17536.jpg",
+  "label": {
+   "productDisplayName": "Mark Taylor Men Blue & White Striped Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Blue",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-16351",
+  "image": "products/p16351.jpg",
+  "label": {
+   "productDisplayName": "Peter England Men Stripes Cream Shirt",
+   "articleType": "Shirts",
+   "baseColour": "Cream",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "beige",
+  "accepted_colors": [
+   "beige",
+   "white"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-14770",
+  "image": "products/p14770.jpg",
+  "label": {
+   "productDisplayName": "Arrow Men Solid Black Shirts",
+   "articleType": "Shirts",
+   "baseColour": "Black",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shirt",
+  "accepted_types": [
+   "dress shirt",
+   "casual shirt"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "18 outfits, no duplicate"
+ },
+ {
+  "id": "P-13714",
+  "image": "products/p13714.jpg",
+  "label": {
+   "productDisplayName": "Proline Black Sleeveless Sweater",
+   "articleType": "Sweaters",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w02 Black Wool Sweater"
+ },
+ {
+  "id": "P-21464",
+  "image": "products/p21464.jpg",
+  "label": {
+   "productDisplayName": "Roxy Women Grey Sweater",
+   "articleType": "Sweaters",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-22627",
+  "image": "products/p22627.jpg",
+  "label": {
+   "productDisplayName": "Nike Men White Sweater",
+   "articleType": "Sweaters",
+   "baseColour": "White",
+   "usage": "Sports",
+   "gender": "Men"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-21123",
+  "image": "products/p21123.jpg",
+  "label": {
+   "productDisplayName": "s.Oliver Men Check Purple Sweater",
+   "articleType": "Sweaters",
+   "baseColour": "Purple",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-19958",
+  "image": "products/p19958.jpg",
+  "label": {
+   "productDisplayName": "United Colors of Benetton Men Solid Red Sweater",
+   "articleType": "Sweaters",
+   "baseColour": "Red",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "red",
+  "accepted_colors": [
+   "red"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-13961",
+  "image": "products/p13961.jpg",
+  "label": {
+   "productDisplayName": "Jealous 21 Women Solid Pink Sweaters",
+   "articleType": "Sweaters",
+   "baseColour": "Pink",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "sweater",
+  "accepted_types": [
+   "sweater"
+  ],
+  "color": "pink",
+  "accepted_colors": [
+   "pink"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-15628",
+  "image": "products/p15628.jpg",
+  "label": {
+   "productDisplayName": "Nike Men AS Squad FT FZ Hoody Black Sweatshirt",
+   "articleType": "Sweatshirts",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "hoodie",
+  "accepted_types": [
+   "hoodie",
+   "sweater"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-15624",
+  "image": "products/p15624.jpg",
+  "label": {
+   "productDisplayName": "Nike Women AS Squad Fleece FZ Hoody Grey Sweatshirts",
+   "articleType": "Sweatshirts",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "hoodie",
+  "accepted_types": [
+   "hoodie",
+   "sweater"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-22364",
+  "image": "products/p22364.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men Hooded  Blue SweatShirt",
+   "articleType": "Sweatshirts",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "hoodie",
+  "accepted_types": [
+   "hoodie",
+   "sweater"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-15623",
+  "image": "products/p15623.jpg",
+  "label": {
+   "productDisplayName": "Nike Women AS Squad Fleece FZ Hoody Purple Sweatshirts",
+   "articleType": "Sweatshirts",
+   "baseColour": "Purple",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "hoodie",
+  "accepted_types": [
+   "hoodie",
+   "sweater"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-22786",
+  "image": "products/p22786.jpg",
+  "label": {
+   "productDisplayName": "Deni Yo Men Washed Blue Jeans",
+   "articleType": "Jeans",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w06 Dark Denim Jeans"
+ },
+ {
+  "id": "P-58562",
+  "image": "products/p58562.jpg",
+  "label": {
+   "productDisplayName": "Puma Women Navy Blue Jeans",
+   "articleType": "Jeans",
+   "baseColour": "Navy Blue",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "navy",
+  "accepted_colors": [
+   "navy",
+   "blue"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-11234",
+  "image": "products/p11234.jpg",
+  "label": {
+   "productDisplayName": "Flying Machine Women Lowrise Black Jeans",
+   "articleType": "Jeans",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-48499",
+  "image": "products/p48499.jpg",
+  "label": {
+   "productDisplayName": "French Connection Women Black Jeans",
+   "articleType": "Jeans",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-30453",
+  "image": "products/p30453.jpg",
+  "label": {
+   "productDisplayName": "Deni Yo Men White Jeans",
+   "articleType": "Jeans",
+   "baseColour": "White",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-27939",
+  "image": "products/p27939.jpg",
+  "label": {
+   "productDisplayName": "Jealous 21 Women Purple Magic Colour Jeans",
+   "articleType": "Jeans",
+   "baseColour": "Purple",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "jeans",
+  "accepted_types": [
+   "jeans"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "20 outfits, no duplicate"
+ },
+ {
+  "id": "P-29683",
+  "image": "products/p29683.jpg",
+  "label": {
+   "productDisplayName": "Indigo Nation Men Black Trouser",
+   "articleType": "Trousers",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "chinos",
+  "accepted_types": [
+   "chinos",
+   "suit trousers"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w07 Black Chino Pants"
+ },
+ {
+  "id": "P-32563",
+  "image": "products/p32563.jpg",
+  "label": {
+   "productDisplayName": "ONLY Women directoire blue Trousers",
+   "articleType": "Trousers",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "chinos",
+  "accepted_types": [
+   "chinos",
+   "suit trousers"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-12953",
+  "image": "products/p12953.jpg",
+  "label": {
+   "productDisplayName": "Basics Men Brown Trousers",
+   "articleType": "Trousers",
+   "baseColour": "Brown",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "chinos",
+  "accepted_types": [
+   "chinos",
+   "suit trousers"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-54192",
+  "image": "products/p54192.jpg",
+  "label": {
+   "productDisplayName": "Highlander Men Khaki Chinos",
+   "articleType": "Trousers",
+   "baseColour": "Khaki",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "chinos",
+  "accepted_types": [
+   "chinos",
+   "suit trousers"
+  ],
+  "color": "khaki",
+  "accepted_colors": [
+   "khaki",
+   "beige",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "25 outfits, no duplicate"
+ },
+ {
+  "id": "P-57824",
+  "image": "products/p57824.jpg",
+  "label": {
+   "productDisplayName": "United Colors of Benetton Green Trouser",
+   "articleType": "Trousers",
+   "baseColour": "Green",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "chinos",
+  "accepted_types": [
+   "chinos",
+   "suit trousers"
+  ],
+  "color": "green",
+  "accepted_colors": [
+   "green",
+   "olive"
+  ],
+  "decision": "buy",
+  "why": "20 outfits, no duplicate"
+ },
+ {
+  "id": "P-39797",
+  "image": "products/p39797.jpg",
+  "label": {
+   "productDisplayName": "Peter England Men Black Formal Trousers",
+   "articleType": "Trousers",
+   "baseColour": "Black",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "suit trousers",
+  "accepted_types": [
+   "suit trousers",
+   "chinos"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "only 2 outfits"
+ },
+ {
+  "id": "P-44664",
+  "image": "products/p44664.jpg",
+  "label": {
+   "productDisplayName": "Wills Lifestyle Women Charcoal Trousers",
+   "articleType": "Trousers",
+   "baseColour": "Charcoal",
+   "usage": "Formal",
+   "gender": "Women"
+  },
+  "garment_type": "suit trousers",
+  "accepted_types": [
+   "suit trousers",
+   "chinos"
+  ],
+  "color": "charcoal",
+  "accepted_colors": [
+   "charcoal",
+   "grey",
+   "black"
+  ],
+  "decision": "skip",
+  "why": "only 2 outfits"
+ },
+ {
+  "id": "P-8948",
+  "image": "products/p8948.jpg",
+  "label": {
+   "productDisplayName": "Indigo Nation Men ID Printed Navy Blue Trousers",
+   "articleType": "Trousers",
+   "baseColour": "Navy Blue",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "suit trousers",
+  "accepted_types": [
+   "suit trousers",
+   "chinos"
+  ],
+  "color": "navy",
+  "accepted_colors": [
+   "navy",
+   "blue"
+  ],
+  "decision": "skip",
+  "why": "only 2 outfits"
+ },
+ {
+  "id": "P-13113",
+  "image": "products/p13113.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men HT Khakhi Short",
+   "articleType": "Shorts",
+   "baseColour": "Khaki",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "shorts",
+  "accepted_types": [
+   "shorts"
+  ],
+  "color": "khaki",
+  "accepted_colors": [
+   "khaki",
+   "beige",
+   "tan"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w08 Khaki Shorts"
+ },
+ {
+  "id": "P-27623",
+  "image": "products/p27623.jpg",
+  "label": {
+   "productDisplayName": "Scullers Men Beige Shorts",
+   "articleType": "Shorts",
+   "baseColour": "Beige",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "shorts",
+  "accepted_types": [
+   "shorts"
+  ],
+  "color": "beige",
+  "accepted_colors": [
+   "beige",
+   "khaki",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "6 outfits, no duplicate"
+ },
+ {
+  "id": "P-32429",
+  "image": "products/p32429.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men Training Black Shorts",
+   "articleType": "Shorts",
+   "baseColour": "Black",
+   "usage": "Sports",
+   "gender": "Men"
+  },
+  "garment_type": "shorts",
+  "accepted_types": [
+   "shorts"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "6 outfits, no duplicate"
+ },
+ {
+  "id": "P-40082",
+  "image": "products/p40082.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men Navy Blue Short",
+   "articleType": "Shorts",
+   "baseColour": "Navy Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "shorts",
+  "accepted_types": [
+   "shorts"
+  ],
+  "color": "navy",
+  "accepted_colors": [
+   "navy",
+   "blue"
+  ],
+  "decision": "buy",
+  "why": "6 outfits, no duplicate"
+ },
+ {
+  "id": "P-53755",
+  "image": "products/p53755.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men Blue Shorts",
+   "articleType": "Shorts",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "shorts",
+  "accepted_types": [
+   "shorts"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "6 outfits, no duplicate"
+ },
+ {
+  "id": "P-12702",
+  "image": "products/p12702.jpg",
+  "label": {
+   "productDisplayName": "Nike Women Capri White Casual Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "White",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w10 White Canvas Sneakers"
+ },
+ {
+  "id": "P-39981",
+  "image": "products/p39981.jpg",
+  "label": {
+   "productDisplayName": "Gas Men Jack Grey Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Grey",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "grey",
+  "accepted_colors": [
+   "grey",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w13 Grey Running Shoes"
+ },
+ {
+  "id": "P-30259",
+  "image": "products/p30259.jpg",
+  "label": {
+   "productDisplayName": "Red Tape Men Navy Blue Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Navy Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "dress shoes",
+   "loafers",
+   "sneakers"
+  ],
+  "color": "navy",
+  "accepted_colors": [
+   "navy",
+   "blue"
+  ],
+  "decision": "buy",
+  "why": "17 outfits, no duplicate"
+ },
+ {
+  "id": "P-43885",
+  "image": "products/p43885.jpg",
+  "label": {
+   "productDisplayName": "Puma Women Black Karmin Lace Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "17 outfits, no duplicate"
+ },
+ {
+  "id": "P-19772",
+  "image": "products/p19772.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Men Vigor Blue Casual Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "buy",
+  "why": "17 outfits, no duplicate"
+ },
+ {
+  "id": "P-32951",
+  "image": "products/p32951.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Neo Men Court Sequence Mid Brown Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Brown",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "17 outfits, no duplicate"
+ },
+ {
+  "id": "P-44658",
+  "image": "products/p44658.jpg",
+  "label": {
+   "productDisplayName": "Vans Unisex Red Old Skool Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Red",
+   "usage": "Casual",
+   "gender": "Unisex"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "red",
+  "accepted_colors": [
+   "red"
+  ],
+  "decision": "buy",
+  "why": "14 outfits, no duplicate"
+ },
+ {
+  "id": "P-7826",
+  "image": "products/p7826.jpg",
+  "label": {
+   "productDisplayName": "Puma Women Future Cat Remix White Blue Shoe",
+   "articleType": "Sports Shoes",
+   "baseColour": "White",
+   "usage": "Sports",
+   "gender": "Women"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "white",
+  "accepted_colors": [
+   "white"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w10 White Canvas Sneakers"
+ },
+ {
+  "id": "P-34650",
+  "image": "products/p34650.jpg",
+  "label": {
+   "productDisplayName": "Fila Women Top Fuel Black Sports Shoes",
+   "articleType": "Sports Shoes",
+   "baseColour": "Black",
+   "usage": "Sports",
+   "gender": "Women"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "17 outfits, no duplicate"
+ },
+ {
+  "id": "P-42029",
+  "image": "products/p42029.jpg",
+  "label": {
+   "productDisplayName": "ADIDAS Women Purple Chill Sports Shoes",
+   "articleType": "Sports Shoes",
+   "baseColour": "Purple",
+   "usage": "Sports",
+   "gender": "Women"
+  },
+  "garment_type": "sneakers",
+  "accepted_types": [
+   "sneakers"
+  ],
+  "color": "purple",
+  "accepted_colors": [
+   "purple"
+  ],
+  "decision": "buy",
+  "why": "14 outfits, no duplicate"
+ },
+ {
+  "id": "P-8063",
+  "image": "products/p8063.jpg",
+  "label": {
+   "productDisplayName": "Red Tape Men's Formal Leather Black Shoe",
+   "articleType": "Formal Shoes",
+   "baseColour": "Black",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shoes",
+  "accepted_types": [
+   "boots",
+   "dress shoes",
+   "loafers"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "only 1 outfits"
+ },
+ {
+  "id": "P-9040",
+  "image": "products/p9040.jpg",
+  "label": {
+   "productDisplayName": "Buckaroo Men Victor Brown Formal Shoes",
+   "articleType": "Formal Shoes",
+   "baseColour": "Brown",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shoes",
+  "accepted_types": [
+   "dress shoes",
+   "loafers"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown",
+   "tan"
+  ],
+  "decision": "skip",
+  "why": "only 1 outfits"
+ },
+ {
+  "id": "P-11891",
+  "image": "products/p11891.jpg",
+  "label": {
+   "productDisplayName": "Franco Leone Men Formal Tan Formal Shoes",
+   "articleType": "Formal Shoes",
+   "baseColour": "Tan",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shoes",
+  "accepted_types": [
+   "dress shoes",
+   "loafers"
+  ],
+  "color": "tan",
+  "accepted_colors": [
+   "tan",
+   "brown",
+   "beige"
+  ],
+  "decision": "skip",
+  "why": "only 1 outfits"
+ },
+ {
+  "id": "P-23245",
+  "image": "products/p23245.jpg",
+  "label": {
+   "productDisplayName": "Arrow Men Formal Coffee Brown Shoes",
+   "articleType": "Formal Shoes",
+   "baseColour": "Coffee Brown",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "dress shoes",
+  "accepted_types": [
+   "dress shoes",
+   "loafers"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown"
+  ],
+  "decision": "skip",
+  "why": "only 1 outfits"
+ },
+ {
+  "id": "P-4184",
+  "image": "products/p4184.jpg",
+  "label": {
+   "productDisplayName": "Rockport Men D2N Desert Boot Dark Brown Shoe",
+   "articleType": "Casual Shoes",
+   "baseColour": "Brown",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "boots",
+  "accepted_types": [
+   "boots"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-9000",
+  "image": "products/p9000.jpg",
+  "label": {
+   "productDisplayName": "Puma Men Archive Boot WTR Brown Casual Shoes",
+   "articleType": "Casual Shoes",
+   "baseColour": "Brown",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "boots",
+  "accepted_types": [
+   "boots"
+  ],
+  "color": "brown",
+  "accepted_colors": [
+   "brown",
+   "tan"
+  ],
+  "decision": "buy",
+  "why": "15 outfits, no duplicate"
+ },
+ {
+  "id": "P-18509",
+  "image": "products/p18509.jpg",
+  "label": {
+   "productDisplayName": "C Vox Men Bubble 1344 Black Jacket",
+   "articleType": "Jackets",
+   "baseColour": "Black",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "puffer jacket",
+  "accepted_types": [
+   "puffer jacket"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w16 Black Puffer Jacket"
+ },
+ {
+  "id": "P-19243",
+  "image": "products/p19243.jpg",
+  "label": {
+   "productDisplayName": "Puma Men Padded Vest Red Jacket",
+   "articleType": "Jackets",
+   "baseColour": "Red",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "puffer jacket",
+  "accepted_types": [
+   "puffer jacket"
+  ],
+  "color": "red",
+  "accepted_colors": [
+   "red"
+  ],
+  "decision": "buy",
+  "why": "60 outfits, no duplicate"
+ },
+ {
+  "id": "P-15465",
+  "image": "products/p15465.jpg",
+  "label": {
+   "productDisplayName": "Puma Men Rime Down Vest Green Jackets",
+   "articleType": "Jackets",
+   "baseColour": "Green",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "puffer jacket",
+  "accepted_types": [
+   "puffer jacket"
+  ],
+  "color": "green",
+  "accepted_colors": [
+   "green",
+   "olive"
+  ],
+  "decision": "buy",
+  "why": "60 outfits, no duplicate"
+ },
+ {
+  "id": "P-27846",
+  "image": "products/p27846.jpg",
+  "label": {
+   "productDisplayName": "Scullers For Her Charcoal Blazer",
+   "articleType": "Blazers",
+   "baseColour": "Charcoal",
+   "usage": "Formal",
+   "gender": "Women"
+  },
+  "garment_type": "blazer",
+  "accepted_types": [
+   "blazer",
+   "suit jacket"
+  ],
+  "color": "charcoal",
+  "accepted_colors": [
+   "charcoal",
+   "grey",
+   "black"
+  ],
+  "decision": "buy",
+  "why": "75 outfits, no duplicate"
+ },
+ {
+  "id": "P-27845",
+  "image": "products/p27845.jpg",
+  "label": {
+   "productDisplayName": "Scullers For Her Black Blazer",
+   "articleType": "Blazers",
+   "baseColour": "Black",
+   "usage": "Formal",
+   "gender": "Women"
+  },
+  "garment_type": "blazer",
+  "accepted_types": [
+   "blazer",
+   "suit jacket"
+  ],
+  "color": "black",
+  "accepted_colors": [
+   "black",
+   "charcoal"
+  ],
+  "decision": "buy",
+  "why": "75 outfits, no duplicate"
+ },
+ {
+  "id": "P-31743",
+  "image": "products/p31743.jpg",
+  "label": {
+   "productDisplayName": "Reid & Taylor Men Semi Formal Olive Blazer",
+   "articleType": "Blazers",
+   "baseColour": "Olive",
+   "usage": "Formal",
+   "gender": "Men"
+  },
+  "garment_type": "blazer",
+  "accepted_types": [
+   "blazer",
+   "suit jacket"
+  ],
+  "color": "olive",
+  "accepted_colors": [
+   "olive",
+   "green",
+   "khaki"
+  ],
+  "decision": "buy",
+  "why": "60 outfits, no duplicate"
+ },
+ {
+  "id": "P-20790",
+  "image": "products/p20790.jpg",
+  "label": {
+   "productDisplayName": "Basics Men Blue Washed Jacket",
+   "articleType": "Jackets",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Men"
+  },
+  "garment_type": "denim jacket",
+  "accepted_types": [
+   "denim jacket"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w18 Denim Jacket"
+ },
+ {
+  "id": "P-8477",
+  "image": "products/p8477.jpg",
+  "label": {
+   "productDisplayName": "Forever New Women Washed Blue Jacket",
+   "articleType": "Jackets",
+   "baseColour": "Blue",
+   "usage": "Casual",
+   "gender": "Women"
+  },
+  "garment_type": "denim jacket",
+  "accepted_types": [
+   "denim jacket"
+  ],
+  "color": "blue",
+  "accepted_colors": [
+   "blue",
+   "navy"
+  ],
+  "decision": "skip",
+  "why": "duplicate of w18 Denim Jacket"
+ }
+]
