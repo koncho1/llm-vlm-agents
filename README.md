@@ -1,5 +1,7 @@
 # Outfit Planner Agent
 
+**Author:** Konrad Chojnacki 481876
+
 ## Installation
 
 Clone the repository:

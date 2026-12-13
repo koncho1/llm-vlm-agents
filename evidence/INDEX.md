@@ -29,7 +29,7 @@
 
 | Deliverable | Where |
 | --- | --- |
-| Documents (46 Wikipedia articles + 5 guides) | `data/docs/` |
+| Documents (46 Wikipedia articles + 5 guides) | `data/docs/`, sources in `data/DOCS_SOURCES.md` |
 | Reproducible index (FastEmbed) | `src/agent_project/retrieval.py`, `data/index/` |
 | LangGraph state graph | `src/agent_project/qa_graph.py`, `evidence/state-graph.png`, `evidence/state-graph.mmd` |
 | Citation check in code | `verify_citations` in `src/agent_project/qa_graph.py` |
@@ -53,3 +53,19 @@
 | Report: effectiveness, safety, time, usage, cost, release recommendation | `evidence/vision-report.md` |
 | Regression tests for each control | `tests/test_vision_agent.py` |
 
+## Meeting 5:
+
+| Deliverable | Where |
+| --- | --- |
+| Final report (2 pages) | `evidence/final-report.md` |
+| Trust-boundary diagrams: what the model may propose vs what the application checks and executes | `evidence/tool-control-diagram.png` (tools and MCP), `evidence/vision-architecture.png` (shop-or-skip agent) |
+| Setup and tests | `uv sync --locked`, `cp .env.example .env` (add the OpenRouter key), `uv run pytest` (mock client, no key needed) |
+| Run: outfit planner | `uv run outfit-planner` |
+| Run: MCP server | `uv run outfit-planner-mcp` |
+| Run: questions from documents | `uv run outfit-ask "Can I wear my suede Chelsea boots in the rain?"` |
+| Run: should I buy this? | `uv run outfit-vision --image data/images/products/p27846.jpg "I'm in a shop. Should I buy this?"` |
+| Rebuild the document index | `uv run outfit-index` |
+| Evaluation: retrieval and answers (47 questions) | `uv run outfit-eval`, results in `evidence/eval-report.md` |
+| Evaluation: visual agent (80 cases, 3 runs each) | `uv run outfit-vision-eval`, results in `evidence/vision-eval/` and `evidence/vision-report.md` |
+| Fixed cases | `data/eval/questions.json`, `data/eval/vision_cases.json` |
+| Data sources | `data/DOCS_SOURCES.md` (documents), `data/images/products/SOURCES.md` (photos) |
