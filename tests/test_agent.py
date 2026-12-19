@@ -198,3 +198,40 @@ def test_invalid_tool_arguments_report_validation_error(tmp_path) -> None:
     assert result["status"] == "success"
     tool_event = next(e for e in _events(trace_path) if e["event"] == "tool_call")
     assert "Invalid arguments" in tool_event["payload"]["result"]["error"]
+
+
+class RecordingClient(MockClient):
+    """Replays responses and remembers which messages each call saw."""
+
+    def __init__(self, responses: list[dict]) -> None:
+        super().__init__(responses)
+        self.seen: list[list[dict]] = []
+
+    def complete(self, messages, tools=None, tool_choice=None) -> dict:
+        self.seen.append([dict(message) for message in messages])
+        return super().complete(messages, tools, tool_choice)
+
+
+def test_history_lets_the_user_answer_the_agents_question(
+    tmp_path, saved_outfits_path
+) -> None:
+    client = RecordingClient(
+        [
+            _final_answer("Hoodie, jeans, boots. Would you like me to save it?"),
+            _save("work"),
+            _final_answer("Saved as work."),
+        ]
+    )
+    trace_path = tmp_path / "conversation.jsonl"
+    history: list[dict] = []
+
+    first = run_agent(client, "Outfit for work.", trace_path, history=history)
+    second = run_agent(client, "yes", trace_path, history=history)
+
+    assert first["status"] == second["status"] == "success"
+    assert second["answer"] == "Saved as work."
+    second_turn = client.seen[1]
+    assert [m["role"] for m in second_turn] == ["system", "user", "assistant", "user"]
+    assert "save it?" in second_turn[2]["content"]
+    assert second_turn[3]["content"] == "yes"
+    assert _stored(saved_outfits_path) == {"work": OUTFIT}

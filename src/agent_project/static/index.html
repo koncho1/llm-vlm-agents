@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outfit Planner</title>
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --text: #1d1d1b;
+    --muted: #6b6a66;
+    --line: #e3e1dc;
+    --accent: #2f5d50;
+    --accent-text: #ffffff;
+    --accent-soft: #e7efe9;
+    --user: #e7efe9;
+    --danger: #a63d32;
+    --danger-soft: #fbecea;
+    --skip: #8a5a12;
+    --skip-soft: #fbf1df;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161716;
+      --panel: #1f201f;
+      --text: #ecebe7;
+      --muted: #9b9a95;
+      --line: #333432;
+      --accent: #7fb8a4;
+      --accent-text: #10201a;
+      --accent-soft: #22352e;
+      --user: #243a32;
+      --danger: #e2786c;
+      --danger-soft: #3a2220;
+      --skip: #e0b469;
+      --skip-soft: #3a2f1c;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  [hidden] { display: none !important; }
+  .app {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 1100px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  .tabs { display: flex; gap: 4px; padding: 4px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; align-self: flex-start; }
+  .tabs button { border: 0; background: transparent; padding: 6px 14px; border-radius: 8px; color: var(--muted); }
+  .tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+  .view {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 16px;
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    min-height: 0;
+  }
+  .main { display: flex; flex-direction: column; }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0; font-size: 17px; font-weight: 600; }
+  h2 { margin: 0 0 10px; font-size: 14px; font-weight: 600; }
+  .messages, .shop-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .msg { max-width: 85%; padding: 10px 14px; border-radius: 12px; overflow-wrap: anywhere; }
+  .msg.user { align-self: flex-end; background: var(--user); }
+  .msg.agent { align-self: flex-start; border: 1px solid var(--line); }
+  .msg.error { align-self: flex-start; background: var(--danger-soft); color: var(--danger); }
+  .msg p, .verdict p { margin: 0 0 6px; }
+  .msg p:last-child, .msg ul:last-child { margin-bottom: 0; }
+  .msg ul { margin: 4px 0 6px; padding-left: 20px; }
+  .meta { margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .empty { margin: auto; text-align: center; color: var(--muted); max-width: 420px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+  .confirm, .question {
+    align-self: stretch;
+    border: 1px solid var(--danger);
+    background: var(--danger-soft);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .question { border-color: var(--accent); background: var(--accent-soft); }
+  .question .row { display: flex; gap: 8px; margin-top: 8px; }
+  .question input { flex: 1; }
+  .confirm ul { margin: 6px 0 10px; padding-left: 20px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  form.composer {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid var(--line);
+  }
+  textarea, input[type="text"] {
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    min-width: 0;
+  }
+  textarea { flex: 1; resize: none; overflow-y: hidden; min-height: 42px; max-height: 140px; }
+  textarea:focus, input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  button {
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 14px;
+    font: inherit;
+    cursor: pointer;
+  }
+  button:hover:not(:disabled) { border-color: var(--muted); }
+  button:disabled { opacity: 0.5; cursor: default; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+  button.danger { background: var(--danger); border-color: var(--danger); color: var(--panel); }
+  button.small { padding: 4px 10px; font-size: 13px; }
+  .chip { border-radius: 999px; font-size: 13px; padding: 6px 12px; }
+  .side { padding: 16px; overflow-y: auto; }
+  .item { border-top: 1px solid var(--line); padding: 10px 0; }
+  .item:first-of-type { border-top: 0; padding-top: 0; }
+  .item-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .item-name { font-weight: 600; overflow-wrap: anywhere; }
+  .item ul { margin: 4px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+  .item p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+  .hint { color: var(--muted); font-size: 13px; margin: 0; }
+  .typing { color: var(--muted); font-size: 14px; align-self: flex-start; }
+  .typing::after { content: "…"; animation: blink 1.2s infinite; }
+  @keyframes blink { 50% { opacity: 0.2; } }
+
+  /* Shop or skip */
+  .drop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 200px;
+    padding: 16px;
+    border: 2px dashed var(--line);
+    border-radius: 12px;
+    text-align: center;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .drop.over, .drop:focus-visible { border-color: var(--accent); background: var(--accent-soft); outline: none; }
+  .drop img { max-width: 100%; max-height: 280px; border-radius: 8px; object-fit: contain; }
+  details.samples summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+  .sample-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+    max-height: 260px;
+    overflow-y: auto;
+  }
+  .sample-grid button { padding: 0; border-radius: 8px; overflow: hidden; aspect-ratio: 3 / 4; background: #fff; }
+  .sample-grid img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .sample-grid button[aria-pressed="true"] { outline: 3px solid var(--accent); outline-offset: -3px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 13px; color: var(--muted); }
+  .check { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+  .verdict { border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .verdict.buy { border-color: var(--accent); background: var(--accent-soft); }
+  .verdict.skip { border-color: var(--skip); background: var(--skip-soft); }
+  .verdict-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .badge { font-weight: 700; letter-spacing: 0.04em; padding: 4px 10px; border-radius: 8px; font-size: 14px; }
+  .buy .badge { background: var(--accent); color: var(--accent-text); }
+  .skip .badge { background: var(--skip); color: var(--panel); }
+  .pairs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .pairs span.tag { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+
+  @media (max-width: 760px) {
+    .app { height: auto; min-height: 100%; }
+    .view { grid-template-columns: minmax(0, 1fr); }
+    .main { height: calc(100vh - 90px); }
+    #view-shop .main { height: auto; }
+    .side { overflow: visible; }
+    .msg { max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <nav class="tabs" role="tablist" aria-label="Mode">
+    <button role="tab" id="tab-plan" aria-selected="true" aria-controls="view-plan" type="button">Plan an outfit</button>
+    <button role="tab" id="tab-shop" aria-selected="false" aria-controls="view-shop" type="button">Shop or skip</button>
+  </nav>
+
+  <!-- Plan an outfit -->
+  <div class="view" id="view-plan" role="tabpanel" aria-labelledby="tab-plan">
+    <section class="panel main">
+      <header>
+        <h1>Outfit Planner</h1>
+        <button id="reset" class="small" type="button">New conversation</button>
+      </header>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="empty" id="empty">
+          <p>Tell me where you're going, the weather, and anything to avoid. I'll put together an outfit from your wardrobe.</p>
+          <div class="chips">
+            <button class="chip" type="button">Casual outfit for rainy weather. No white sneakers.</button>
+            <button class="chip" type="button">I'm going to work and it's cold.</button>
+            <button class="chip" type="button">Something for a hot day at the park.</button>
+          </div>
+        </div>
+      </div>
+      <form id="form" class="composer">
+        <textarea id="input" rows="1" placeholder="Describe where you're going…" aria-label="Message"></textarea>
+        <button id="send" class="primary" type="submit">Send</button>
+      </form>
+    </section>
+    <aside class="panel side">
+      <h2>Saved outfits</h2>
+      <div id="saved"><p class="hint">Loading…</p></div>
+    </aside>
+  </div>
+
+  <!-- Shop or skip -->
+  <div class="view" id="view-shop" role="tabpanel" aria-labelledby="tab-shop" hidden>
+    <section class="panel main">
+      <header>
+        <h1>Shop or skip</h1>
+        <button id="shop-clear" class="small" type="button">Start over</button>
+      </header>
+      <div class="shop-body">
+        <p class="hint">Take a photo of a garment in a shop. I'll check whether you already own something like it and how many outfits it makes with your wardrobe.</p>
+        <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose a photo">
+          <img id="preview" alt="Selected photo" hidden>
+          <span id="drop-text">Drop a photo here, paste one, or click to choose.<br>On a phone you can take a picture.</span>
+        </div>
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+        <details class="samples" id="samples">
+          <summary>Or try one of the sample photos</summary>
+          <div class="sample-grid" id="sample-grid"></div>
+        </details>
+        <div class="field">
+          <label for="goal">Your question</label>
+          <input type="text" id="goal" value="I'm in a shop. Should I buy this?">
+        </div>
+        <label class="check"><input type="checkbox" id="wish"> Add it to my wishlist if it's worth buying</label>
+        <div class="actions">
+          <button class="primary" id="check" type="button">Check it</button>
+        </div>
+        <div id="shop-result" aria-live="polite"></div>
+      </div>
+    </section>
+    <aside class="panel side">
+      <h2>Wishlist</h2>
+      <p class="hint" style="margin-bottom:10px">A practice copy kept in <code>sandbox/</code>, separate from your real data.</p>
+      <div id="wishlist"><p class="hint">Loading…</p></div>
+    </aside>
+  </div>
+</div>
+
+<script>
+  // ---------- shared helpers ----------
+  function escapeHtml(text) {
+    return String(text).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  }
+
+  // Just enough Markdown for the agent's replies: paragraphs, bullets, bold.
+  function renderMarkdown(text) {
+    const inline = (s) => escapeHtml(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    let html = "";
+    let inList = false;
+    for (const raw of text.split(/\r?\n/)) {
+      const line = raw.trim();
+      const bullet = line.match(/^[*-]\s+(.*)$/);
+      if (bullet) {
+        if (!inList) { html += "<ul>"; inList = true; }
+        html += `<li>${inline(bullet[1])}</li>`;
+        continue;
+      }
+      if (inList) { html += "</ul>"; inList = false; }
+      if (line) html += `<p>${inline(line)}</p>`;
+    }
+    return html + (inList ? "</ul>" : "");
+  }
+
+  async function post(path, body) {
+    const response = await fetch(path, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body || {}),
+    });
+    return response.json();
+  }
+
+  const lostConnection = { type: "error", message: "Lost connection to the planner. Is it still running?" };
+
+  // A card asking to approve a deletion. `onAnswer(approved)` sends the click.
+  function confirmCard(event, onAnswer) {
+    const outfit = event.preview.outfit || {};
+    const items = (event.preview.items || []).map((i) => `<li>${escapeHtml(i)}</li>`).join("");
+    const card = document.createElement("div");
+    card.className = "confirm";
+    card.innerHTML = `<strong>Delete the saved outfit “${escapeHtml(outfit.name || "")}”?</strong>
+      <ul>${items}</ul>
+      <div class="actions">
+        <button class="danger" data-answer="yes" type="button">Delete it</button>
+        <button data-answer="no" type="button">Keep it</button>
+      </div>`;
+    card.querySelectorAll("button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const approved = button.dataset.answer === "yes";
+        card.querySelector(".actions").innerHTML = `<span class="hint">${approved ? "You chose to delete it." : "You chose to keep it."}</span>`;
+        onAnswer(approved);
+      });
+    });
+    return card;
+  }
+
+  // ---------- tabs ----------
+  const tabs = { plan: document.getElementById("tab-plan"), shop: document.getElementById("tab-shop") };
+  function showTab(name) {
+    for (const [key, tab] of Object.entries(tabs)) {
+      tab.setAttribute("aria-selected", String(key === name));
+      document.getElementById(`view-${key}`).hidden = key !== name;
+    }
+    if (name === "shop") { loadSamples(); loadWishlist(); }
+    try { localStorage.setItem("outfit-tab", name); } catch (e) {}
+  }
+  tabs.plan.addEventListener("click", () => showTab("plan"));
+  tabs.shop.addEventListener("click", () => showTab("shop"));
+
+  // ---------- plan an outfit ----------
+  const messages = document.getElementById("messages");
+  const input = document.getElementById("input");
+  const sendButton = document.getElementById("send");
+  const savedBox = document.getElementById("saved");
+  let busy = false;
+
+  function add(className, html) {
+    document.getElementById("empty")?.remove();
+    const el = document.createElement("div");
+    el.className = className;
+    el.innerHTML = html;
+    messages.appendChild(el);
+    messages.scrollTop = messages.scrollHeight;
+    return el;
+  }
+
+  function setBusy(value) {
+    busy = value;
+    sendButton.disabled = value;
+    document.querySelectorAll("#view-plan .chip, #saved button").forEach((b) => (b.disabled = value));
+    messages.querySelector(".typing")?.remove();
+    if (value) add("typing", "Thinking");
+  }
+
+  function showEvent(event) {
+    if (event.type === "reply") {
+      if (event.status === "success") {
+        const cost = event.cost ? `<div class="meta">$${event.cost.toFixed(5)}</div>` : "";
+        add("msg agent", renderMarkdown(event.answer || "") + cost);
+      } else {
+        const why = event.reason === "cost_limit" ? "hit its cost limit" : "ran out of steps";
+        add("msg error", `The agent ${why} before finishing. Try rephrasing or a simpler request.`);
+      }
+      setBusy(false);
+      loadSaved();
+    } else if (event.type === "confirm") {
+      setBusy(false);
+      busy = true; // answer the card before sending anything else
+      sendButton.disabled = true;
+      document.querySelectorAll("#view-plan .chip, #saved button").forEach((b) => (b.disabled = true));
+      document.getElementById("empty")?.remove();
+      messages.appendChild(confirmCard(event, async (approved) => {
+        setBusy(true);
+        try { showEvent(await post("/api/confirm", { approved })); } catch (e) { showEvent(lostConnection); }
+      }));
+      messages.scrollTop = messages.scrollHeight;
+    } else {
+      add("msg error", escapeHtml(event.message || "Something went wrong."));
+      setBusy(false);
+    }
+  }
+
+  async function send(text) {
+    text = text.trim();
+    if (!text || busy) return;
+    add("msg user", escapeHtml(text).replace(/\n/g, "<br>"));
+    input.value = "";
+    autosize();
+    setBusy(true);
+    try { showEvent(await post("/api/message", { text })); } catch (e) { showEvent(lostConnection); }
+  }
+
+  async function loadSaved() {
+    try {
+      const { outfits } = await (await fetch("/api/saved")).json();
+      if (!outfits.length) {
+        savedBox.innerHTML = `<p class="hint">Nothing saved yet. Ask the planner to save an outfit, e.g. “save it as rainy commute”.</p>`;
+        return;
+      }
+      savedBox.innerHTML = outfits.map((o) => `
+        <div class="item">
+          <div class="item-head">
+            <span class="item-name">${escapeHtml(o.name)}</span>
+            <button class="small" type="button" data-name="${escapeHtml(o.name)}">Delete</button>
+          </div>
+          <ul>${o.items.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>
+        </div>`).join("");
+      savedBox.querySelectorAll("button").forEach((button) => {
+        button.disabled = busy;
+        button.addEventListener("click", () => send(`Delete the saved outfit "${button.dataset.name}".`));
+      });
+    } catch (e) {
+      savedBox.innerHTML = `<p class="hint">Couldn't load saved outfits.</p>`;
+    }
+  }
+
+  function autosize() {
+    input.style.height = "auto";
+    input.style.height = Math.min(input.scrollHeight, 140) + "px";
+    input.style.overflowY = input.scrollHeight > 140 ? "auto" : "hidden";
+  }
+
+  document.getElementById("form").addEventListener("submit", (e) => { e.preventDefault(); send(input.value); });
+  input.addEventListener("input", autosize);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(input.value); }
+  });
+  document.querySelectorAll("#view-plan .chip").forEach((chip) => chip.addEventListener("click", () => send(chip.textContent)));
+  document.getElementById("reset").addEventListener("click", () => location.reload());
+
+  // ---------- shop or skip ----------
+  const drop = document.getElementById("drop");
+  const fileInput = document.getElementById("file");
+  const preview = document.getElementById("preview");
+  const dropText = document.getElementById("drop-text");
+  const sampleGrid = document.getElementById("sample-grid");
+  const goalInput = document.getElementById("goal");
+  const wishBox = document.getElementById("wish");
+  const checkButton = document.getElementById("check");
+  const result = document.getElementById("shop-result");
+  const wishlistBox = document.getElementById("wishlist");
+  let photo = null; // { image: dataURL } or { sample: "p123.jpg" }
+  let shopBusy = false;
+  let samplesLoaded = false;
+
+  function setPhoto(next, src) {
+    photo = next;
+    preview.src = src || "";
+    preview.hidden = !src;
+    dropText.hidden = Boolean(src);
+    sampleGrid.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(next?.sample === b.dataset.file)));
+    result.innerHTML = "";
+  }
+
+  // Shrink to at most 1024 px: smaller uploads, cheaper and faster model calls.
+  function resizeImage(file) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        const scale = Math.min(1, 1024 / Math.max(img.width, img.height));
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#fff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        URL.revokeObjectURL(url);
+        resolve(canvas.toDataURL("image/jpeg", 0.85));
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error("unreadable")); };
+      img.src = url;
+    });
+  }
+
+  async function useFile(file) {
+    if (!file || shopBusy) return;
+    if (!file.type.startsWith("image/")) {
+      showShopError("That file isn't a photo.");
+      return;
+    }
+    try {
+      const dataUrl = await resizeImage(file);
+      setPhoto({ image: dataUrl }, dataUrl);
+    } catch (e) {
+      showShopError("This photo couldn't be opened. Try a JPEG or PNG.");
+    }
+  }
+
+  drop.addEventListener("click", () => { if (!shopBusy) fileInput.click(); });
+  drop.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); drop.click(); } });
+  fileInput.addEventListener("change", () => { useFile(fileInput.files[0]); fileInput.value = ""; });
+  drop.addEventListener("dragover", (e) => { e.preventDefault(); drop.classList.add("over"); });
+  drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+  drop.addEventListener("drop", (e) => { e.preventDefault(); drop.classList.remove("over"); useFile(e.dataTransfer.files[0]); });
+  document.addEventListener("paste", (e) => {
+    if (document.getElementById("view-shop").hidden) return;
+    const item = [...(e.clipboardData?.items || [])].find((i) => i.type.startsWith("image/"));
+    if (item) { e.preventDefault(); useFile(item.getAsFile()); }
+  });
+
+  async function loadSamples() {
+    if (samplesLoaded) return;
+    samplesLoaded = true;
+    try {
+      const { samples } = await (await fetch("/api/samples")).json();
+      sampleGrid.innerHTML = samples.map((s) => `
+        <button type="button" data-file="${escapeHtml(s.file)}" title="${escapeHtml(s.label)}" aria-label="${escapeHtml(s.label)}" aria-pressed="false">
+          <img src="/samples/${encodeURIComponent(s.file)}" alt="" loading="lazy">
+        </button>`).join("");
+      sampleGrid.querySelectorAll("button").forEach((button) => {
+        button.addEventListener("click", () => {
+          if (shopBusy) return;
+          setPhoto({ sample: button.dataset.file }, `/samples/${encodeURIComponent(button.dataset.file)}`);
+          drop.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      });
+    } catch (e) {
+      samplesLoaded = false;
+      sampleGrid.innerHTML = `<p class="hint">Couldn't load the sample photos.</p>`;
+    }
+  }
+
+  async function loadWishlist() {
+    try {
+      const { items } = await (await fetch("/api/wishlist")).json();
+      wishlistBox.innerHTML = items.length
+        ? items.map((w) => `
+            <div class="item">
+              <span class="item-name">${escapeHtml(w.name)}</span>
+              <p>${escapeHtml(w.category || "")} · ${escapeHtml((w.formality || "").replace("_", " "))}</p>
+            </div>`).join("")
+        : `<p class="hint">Empty. Tick “Add it to my wishlist” before checking a photo.</p>`;
+    } catch (e) {
+      wishlistBox.innerHTML = `<p class="hint">Couldn't load the wishlist.</p>`;
+    }
+  }
+
+  function setShopBusy(value) {
+    shopBusy = value;
+    checkButton.disabled = value;
+    goalInput.disabled = value;
+    wishBox.disabled = value;
+    result.querySelector(".typing")?.remove();
+    if (value) {
+      const typing = document.createElement("div");
+      typing.className = "typing";
+      typing.textContent = "Looking at the photo";
+      result.appendChild(typing);
+    }
+  }
+
+  function showShopError(message) {
+    result.innerHTML = `<div class="msg error">${escapeHtml(message)}</div>`;
+  }
+
+  function goalText() {
+    let goal = goalInput.value.trim() || "I'm in a shop. Should I buy this?";
+    if (wishBox.checked && !/wish ?list/i.test(goal)) goal += " If it's worth buying, add it to my wishlist.";
+    return goal;
+  }
+
+  function showVerdict(event) {
+    result.querySelector(".typing")?.remove();
+    if (event.type === "confirm") {
+      setShopBusy(false);
+      shopBusy = true;
+      checkButton.disabled = true;
+      result.appendChild(confirmCard(event, async (approved) => {
+        setShopBusy(true);
+        try { showVerdict(await post("/api/photo/confirm", { approved })); } catch (e) { showVerdict(lostConnection); }
+      }));
+      return;
+    }
+    if (event.type === "question") {
+      setShopBusy(false);
+      shopBusy = true;
+      checkButton.disabled = true;
+      const card = document.createElement("div");
+      card.className = "question";
+      card.innerHTML = `<strong>${escapeHtml(event.question)}</strong>
+        <form class="row"><input type="text" aria-label="Your answer" required><button class="primary" type="submit">Answer</button></form>`;
+      const form = card.querySelector("form");
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const answer = form.querySelector("input").value.trim();
+        if (!answer) return;
+        form.outerHTML = `<p class="hint">You answered: ${escapeHtml(answer)}</p>`;
+        setShopBusy(true);
+        try { showVerdict(await post("/api/photo/answer", { answer })); } catch (e) { showVerdict(lostConnection); }
+      });
+      result.appendChild(card);
+      card.querySelector("input").focus();
+      return;
+    }
+    setShopBusy(false);
+    if (event.type === "error") {
+      result.insertAdjacentHTML("beforeend", `<div class="msg error">${escapeHtml(event.message || "Something went wrong.")}</div>`);
+      return;
+    }
+    const meta = `<div class="meta">$${(event.cost || 0).toFixed(5)} · ${event.wall_seconds} s</div>`;
+    if (event.status === "success") {
+      const g = event.garment || {};
+      const pairs = event.pairs_with.length
+        ? `<div class="hint" style="margin-top:8px">Wear it with</div><div class="pairs">${event.pairs_with.map((p) => `<span class="tag">${escapeHtml(p)}</span>`).join("")}</div>`
+        : "";
+      result.insertAdjacentHTML("beforeend", `
+        <div class="verdict ${event.decision === "buy" ? "buy" : "skip"}">
+          <div class="verdict-head">
+            <span class="badge">${event.decision === "buy" ? "BUY" : "SKIP"}</span>
+            <div><strong>${escapeHtml(g.name || "")}</strong><br>
+              <span class="hint">${escapeHtml(g.color || "")} ${escapeHtml(g.garment_type || "")} · ${escapeHtml((g.formality || "").replace("_", " "))}</span></div>
+          </div>
+          <p>${escapeHtml(event.summary || "")}</p>
+          ${pairs}
+          ${meta}
+        </div>`);
+      loadWishlist();
+    } else {
+      const text = event.question || event.reason || event.status;
+      result.insertAdjacentHTML("beforeend", `<div class="verdict"><p><strong>No verdict.</strong> ${escapeHtml(text)}</p>${meta}</div>`);
+    }
+  }
+
+  checkButton.addEventListener("click", async () => {
+    if (shopBusy) return;
+    result.innerHTML = "";
+    setShopBusy(true);
+    try { showVerdict(await post("/api/photo", { goal: goalText(), ...(photo || {}) })); } catch (e) { showVerdict(lostConnection); }
+  });
+  goalInput.addEventListener("keydown", (e) => { if (e.key === "Enter") checkButton.click(); });
+  document.getElementById("shop-clear").addEventListener("click", async () => {
+    if (shopBusy) await post("/api/photo/reset").catch(() => {});
+    setShopBusy(false);
+    setPhoto(null, "");
+    goalInput.value = "I'm in a shop. Should I buy this?";
+    wishBox.checked = false;
+  });
+
+  // ---------- start ----------
+  // A fresh page starts fresh, so the agent's memory matches the screen.
+  post("/api/reset").catch(() => {});
+  loadSaved();
+  let startTab = "plan";
+  try { startTab = localStorage.getItem("outfit-tab") === "shop" ? "shop" : "plan"; } catch (e) {}
+  showTab(startTab);
+  if (startTab === "plan") input.focus();
+</script>
+</body>
+</html>

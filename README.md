@@ -70,10 +70,36 @@ Enter a request such as `Suggest a casual outfit for rainy weather. No white
 sneakers.`. The agent calls `get_weather_profile` to resolve "rainy" into
 precipitation/wind/temperature and a recommended tag (`rain`), then calls
 `search_wardrobe` per category with that tag and the exclusion applied, and
-replies once it has a full outfit. Each run's trace is written to
-`traces/run-<timestamp>.jsonl`. Example traces of a successful run and a
+replies once it has a full outfit. Keep typing to answer the agent's
+questions or follow up (for example `save it as "rainy commute"`); press
+Enter on an empty line or type `exit` to finish. Each conversation's trace
+is written to `traces/run-<timestamp>.jsonl`. Example traces of a successful run and a
 step-limit failure are in `evidence/trace-success.jsonl` and
 `evidence/trace-step-limit.jsonl`.
+
+### Web UI
+
+```bash
+uv run outfit-ui
+```
+
+Opens a local page at `http://127.0.0.1:8000` (`--port` to change it,
+`--no-browser` to skip opening it) with two tabs. The server listens on
+127.0.0.1 only. Reloading the page starts over.
+
+- **Plan an outfit** runs the same agent as the terminal version, with a list
+  of saved outfits beside the chat. When the agent wants to delete an outfit,
+  the page shows the outfit's items and waits for you to click **Delete it**
+  or **Keep it**; nothing is deleted before that click. Traces go to
+  `traces/ui-<timestamp>.jsonl`.
+- **Shop or skip** runs the photo agent described in
+  [Should I Buy This?](#should-i-buy-this). Drop, paste, or choose a photo (a
+  phone can take one), or pick one of the 74 sample photos. The browser shrinks
+  it to at most 1024 px before sending it; the server accepts only JPEG, PNG,
+  or WebP, writes the upload to a temporary file for the run, and deletes it
+  afterwards. If the agent asks a question, you answer it on the page. Its
+  wishlist and saved outfits are the practice copies in `sandbox/`, shown on
+  the right. Traces go to `traces/ui-vision-<timestamp>.jsonl`.
 
 To demonstrate the `step_limit` failure path against the live model, tighten
 the per-run budget below the course default of 12:

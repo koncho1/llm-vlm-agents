@@ -96,6 +96,11 @@ def test_approved_confirmation_shows_real_target_and_runs_once(
     assert result["status"] == "deleted"
     assert previews[0][0] == "delete_saved_outfit"
     assert previews[0][1]["outfit"]["item_ids"] == OUTFIT
+    assert previews[0][1]["items"] == [
+        "Charcoal Hoodie",
+        "Dark Denim Jeans",
+        "Black Waterproof Boots",
+    ]
     assert _saved(saved_outfits_path) == []
 
 

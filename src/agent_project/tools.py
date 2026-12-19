@@ -161,7 +161,25 @@ def find_saved_outfit(name: str) -> dict[str, Any]:
             "name": args.name,
             "saved_names": [o["name"] for o in outfits],
         }
-    return {"status": "found", "outfit": outfit}
+    return {
+        "status": "found",
+        "outfit": outfit,
+        # Ids alone mean nothing to the person asked to approve the deletion.
+        "items": _item_names(outfit["item_ids"]),
+    }
+
+
+def list_saved_outfits() -> list[dict[str, Any]]:
+    """Every saved outfit with its item names, for showing to the user."""
+    return [
+        {**outfit, "items": _item_names(outfit["item_ids"])}
+        for outfit in _load_saved_outfits()
+    ]
+
+
+def _item_names(item_ids: list[str]) -> list[str]:
+    wardrobe = {item["id"]: item["name"] for item in _load_json("wardrobe.json")}
+    return [wardrobe.get(item_id, item_id) for item_id in item_ids]
 
 
 def save_outfit(name: str, item_ids: list[str]) -> dict[str, Any]:

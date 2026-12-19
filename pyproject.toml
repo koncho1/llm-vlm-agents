@@ -22,6 +22,7 @@ dev = [
 [project.scripts]
 outfit-planner = "agent_project.cli:main"
 outfit-planner-mcp = "agent_project.mcp_server:main"
+outfit-ui = "agent_project.web:main"
 outfit-index = "agent_project.retrieval:main"
 outfit-ask = "agent_project.ask:main"
 outfit-eval = "agent_project.evaluate:main"

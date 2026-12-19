@@ -39,11 +39,16 @@ never include an excluded item or color in the final outfit.
 5. When you have enough information, reply with the final outfit as plain \
 text (one item per category, briefly justified by the weather) and do not \
 call any more tools.
-6. Only if the user asks to save the outfit, call save_outfit with the item ids \
-from search results before your final reply, then act on its status:
+6. Only if the user asks to save the outfit, or to replace a saved outfit with \
+it, call save_outfit with the item ids from search results before your final \
+reply. If you offered to save and the user agrees, that counts as asking. \
+To replace, first find the complete new outfit, then call save_outfit with \
+the existing name; never delete the old outfit before that. \
+Then act on its status:
    - saved: report the saved name.
    - already_exists: if the user asked to replace the existing outfit, call \
-delete_saved_outfit and then save_outfit again. Otherwise save under a new name \
+delete_saved_outfit and then save_outfit again with the same name, so the new \
+outfit takes its place. Otherwise save under a new name \
 such as "<name>-2" and tell the user.
    - not_found or invalid_outfit: fix the item ids and save again.
 7. If delete_saved_outfit returns confirmation_denied or confirmation_required, \
@@ -65,14 +70,17 @@ def run_agent(
     max_steps: int = MAX_STEPS,
     max_cost: float = MAX_COST_USD,
     confirm: Confirm | None = None,
+    history: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Run the agent loop. `max_steps`/`max_cost` default to the course budget
     but can be tightened to reliably exercise the step_limit/cost_limit path.
-    `confirm` asks the real user about sensitive tools; without it they never run."""
-    messages: list[dict[str, Any]] = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": request},
-    ]
+    `confirm` asks the real user about sensitive tools; without it they never run.
+    Pass the same `history` list on every turn to continue a conversation, so the
+    user can answer the agent's questions; budgets still apply to each turn."""
+    messages: list[dict[str, Any]] = history if history is not None else []
+    if not messages:
+        messages.append({"role": "system", "content": SYSTEM_PROMPT})
+    messages.append({"role": "user", "content": request})
     total_cost = 0.0
 
     def traced_confirm(name: str, preview: dict[str, Any]) -> bool:
@@ -98,6 +106,7 @@ def run_agent(
                 append_trace(
                     trace_path, "run_complete", {"step": step, "total_cost": total_cost}
                 )
+            messages.append({"role": "assistant", "content": result.get("text") or ""})
             return {
                 "status": "success",
                 "answer": result.get("text"),

@@ -35,9 +35,9 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    request = input(
+    request = read_request(
         "Describe where you're going, the weather, and any preferences: "
-    ).strip()
+    )
     if not request:
         print("No request provided.")
         return
@@ -45,19 +45,34 @@ def main() -> None:
     client = OpenRouterClient()
     stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     trace_path = TRACES_DIR / f"run-{stamp}.jsonl"
-    result = run_agent(
-        client,
-        request,
-        trace_path=trace_path,
-        max_steps=args.max_steps,
-        confirm=ask_user,
-    )
+    history: list[dict[str, Any]] = []
 
-    if result["status"] == "success":
-        print("\n" + result["answer"])
-    else:
-        print(f"\nRun failed: {result['reason']} after {result['steps']} steps.")
+    # Keep the conversation going so the user can answer the agent's questions.
+    while request:
+        result = run_agent(
+            client,
+            request,
+            trace_path=trace_path,
+            max_steps=args.max_steps,
+            confirm=ask_user,
+            history=history,
+        )
+        if result["status"] == "success":
+            print("\n" + result["answer"])
+        else:
+            print(f"\nRun failed: {result['reason']} after {result['steps']} steps.")
+        request = read_request("\nYou (press Enter to finish): ")
+
     print(f"\nTrace saved to {trace_path}")
+
+
+def read_request(prompt: str) -> str:
+    """Read the next message; an empty line, 'exit', or end of input ends it."""
+    try:
+        text = input(prompt).strip()
+    except EOFError:
+        return ""
+    return "" if text.lower() in {"exit", "quit"} else text
 
 
 if __name__ == "__main__":

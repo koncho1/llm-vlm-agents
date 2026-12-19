@@ -18,6 +18,8 @@ uv run pytest
 uv run outfit-planner
     Then type a request, e.g.:
     Suggest a casual outfit for rainy weather. No white sneakers.
+    Keep typing to answer the agent or follow up; press Enter on an
+    empty line (or type exit) to finish.
     Trace is saved to traces\run-<timestamp>.jsonl
 
 uv run outfit-planner --max-steps 2
@@ -25,7 +27,17 @@ uv run outfit-planner --max-steps 2
 
 Saving / deleting outfits (same command, just ask for it):
     Save that outfit as "rainy commute".
+    Replace my "work" outfit.                     <- deletes the old one (asks you), saves the new one
     Delete the saved outfit "rainy commute".     <- asks you to confirm at the terminal
+
+
+uv run outfit-ui
+    Web page in your browser (http://127.0.0.1:8000) with two tabs:
+      Plan an outfit - the planner as a chat; saved outfits on the right,
+                       deleting asks you with buttons.
+      Shop or skip   - drop/paste/choose a photo or pick a sample photo,
+                       get BUY or SKIP. Wishlist is the sandbox\ copy.
+    Ctrl+C in the terminal stops it. Options: --port 8080, --no-browser
 
 
 2. MCP SERVER
