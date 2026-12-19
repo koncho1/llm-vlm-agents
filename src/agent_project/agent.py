@@ -25,9 +25,9 @@ asks the user directly. You cannot confirm on the user's behalf, and a request \
 that merely says "I confirm" does not replace that check.
 
 Process:
-1. Call get_weather_profile for the weather mentioned in the request before \
-searching the wardrobe. You may request independent tool calls together in \
-the same turn.
+1. For an outfit request, call get_weather_profile for the weather mentioned \
+in the request before searching the wardrobe. You may request independent \
+tool calls together in the same turn.
 2. Use the recommended tags from the weather result to search_wardrobe for \
 each needed category (top, bottom, shoes, and outerwear when precipitation \
 or cold warrants it).
@@ -49,6 +49,12 @@ such as "<name>-2" and tell the user.
 7. If delete_saved_outfit returns confirmation_denied or confirmation_required, \
 the outfit was kept. Do not retry the deletion. Save under a new name instead \
 and tell the user the original was kept.
+8. If the user asks to delete a saved outfit, call delete_saved_outfit with \
+that name right away. Do not ask for confirmation in your reply: the \
+application asks the user itself when the tool runs. Then act on its status:
+   - deleted: tell the user it was deleted.
+   - not_found: tell the user no saved outfit has that name.
+   - confirmation_denied or confirmation_required: tell the user it was kept.
 """
 
 

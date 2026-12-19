@@ -1,0 +1,83 @@
+Outfit Planner Agent - commands
+==============================
+Run everything from the project folder (llv-vlm-agents) in PowerShell.
+
+
+SETUP (once)
+------------
+uv sync --locked
+copy .env.example .env
+    Then open .env and paste your OpenRouter key. Never commit .env.
+
+uv run pytest
+    Runs the 75 tests. No API key needed.
+
+
+1. OUTFIT PLANNER (text agent)
+------------------------------
+uv run outfit-planner
+    Then type a request, e.g.:
+    Suggest a casual outfit for rainy weather. No white sneakers.
+    Trace is saved to traces\run-<timestamp>.jsonl
+
+uv run outfit-planner --max-steps 2
+    Shows the step-limit failure (budget lowered from 12 to 2).
+
+Saving / deleting outfits (same command, just ask for it):
+    Save that outfit as "rainy commute".
+    Delete the saved outfit "rainy commute".     <- asks you to confirm at the terminal
+
+
+2. MCP SERVER
+-------------
+uv run outfit-planner-mcp
+    Starts a local stdio server with get_weather_profile, search_wardrobe,
+    save_outfit (delete is not exposed). Connect an MCP client with:
+    "command": "uv", "args": ["run", "--directory", "<path-to-repo>", "outfit-planner-mcp"]
+
+
+3. CLOTHING Q&A (retrieval over the documents)
+----------------------------------------------
+uv run outfit-index
+    Builds the search index from the documents (run once, or after changing them).
+
+uv run outfit-ask "Can I wear my suede Chelsea boots in the snow?"
+    Answers with citations from the documents. Without a question it prompts you.
+
+uv run outfit-eval
+    Evaluates retrieval and answers (uses the model).
+
+uv run outfit-eval --retrieval-only
+    Evaluates retrieval only, no model calls, free.
+
+
+4. SHOP-OR-SKIP (photo agent)
+-----------------------------
+uv run outfit-vision --image data/images/products/p27846.jpg "I'm in a shop. Should I buy this?"
+    Charcoal blazer -> BUY (the run shown in the presentation).
+
+uv run outfit-vision --image data/images/products/p57933.jpg "I'm in a shop. Should I buy this?"
+    Grey T-shirt -> SKIP (you already own w01).
+
+uv run outfit-vision --image data/images/products/p10861.jpg "I'm in a shop. Should I buy this?"
+    White T-shirt -> BUY.
+
+uv run outfit-vision "Should I buy this?"
+    No photo -> the agent asks for one instead of guessing.
+
+Any of the 74 photos in data\images\products works the same way.
+
+
+5. PHOTO EVALUATION
+-------------------
+uv run outfit-vision-eval
+    All 80 cases x 3 runs (240 runs, takes a while, uses the model).
+
+uv run outfit-vision-eval --runs 1
+    One run per case (faster).
+
+uv run outfit-vision-eval --case P-57933 --runs 1
+    A single case. Repeat --case to pick several.
+
+uv run outfit-vision-eval --cases data/eval/vision_cases.json --out evidence/my-eval
+    Choose the case file and the output folder.
